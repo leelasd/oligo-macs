@@ -1,0 +1,24 @@
+=== STEP 2: 6D RIGID BODY TRANSFORMATION MATRIX & HASH ===
+Monomer: AGLY (Conformer 0)
+
+N-terminal Coordinate Stub T_lower (4x4 Homogeneous Matrix):
+[[ 0.616  -0.5551  0.5589  1.4847]
+ [-0.084  -0.7518 -0.654   0.1943]
+ [ 0.7832  0.3559 -0.5098 -0.6954]
+ [ 0.      0.      0.      1.    ]]
+
+C-terminal Coordinate Stub T_upper (4x4 Homogeneous Matrix):
+[[-0.7075 -0.4325 -0.559   0.0667]
+ [-0.0557 -0.7543  0.6541 -2.66  ]
+ [-0.7045  0.4939  0.5096  1.412 ]
+ [ 0.      0.      0.      1.    ]]
+
+Relative 6D Transformation Matrix RT_NC = (T_lower^-1 @ T_upper):
+[[-9.8300e-01  1.8380e-01 -2.0000e-04  1.0169e+00]
+ [ 1.8380e-01  9.8300e-01 -1.0000e-04  3.6830e+00]
+ [ 2.0000e-04 -1.0000e-04 -1.0000e+00  0.0000e+00]
+ [ 0.0000e+00  0.0000e+00  0.0000e+00  1.0000e+00]]
+
+Cartesian Translation Vector: [dx=1.017, dy=3.683, dz=0.000] Angstroms
+Span Distance: 3.821 Angstroms
+Discretized 64-bit Hash Key: 576461011157045439 (Stored in getpy.Dict)
