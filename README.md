@@ -104,6 +104,21 @@ python -m oligo_macs.workflow validate \
   --receptor-pdbqt demo_cypa_kras/receptor/CypA_KRAS_G12V_8TBM_ph7.4.pdbqt \
   --box-center 2.856 -13.017 -32.059 --top-n 10 --exhaustiveness 8 --resume \
   --output-dir validated_structures --output permeable_champions_report.json
+# 4. Screen & template-validate any external enumerated CSV library (e.g., SynthI 1,680 KRAS macrocycles)
+python -m oligo_macs.workflow screen-csv \
+  --input demo_cypa_kras/synthi_evaluation/synthi_eval_panel.csv \
+  --stereo-template-sdf demo_cypa_kras/input/8TBM_ZNI_chainC.sdf \
+  --receptor-pdb demo_cypa_kras/receptor/CypA_KRAS_G12V_8TBM_ph7.4.pdb \
+  --receptor-pdbqt demo_cypa_kras/receptor/CypA_KRAS_G12V_8TBM_ph7.4.pdbqt \
+  --box-center 2.856 -13.017 -32.059 --limit 80 --output synthi_screen.json
+
+python -m oligo_macs.workflow validate-congeneric \
+  --input demo_cypa_kras/synthi_evaluation/synthi_congeneric_12.csv \
+  --template-sdf demo_cypa_kras/input/8TBM_ZNI_chainC.sdf \
+  --receptor-pdb demo_cypa_kras/receptor/CypA_KRAS_G12V_8TBM_ph7.4.pdb \
+  --receptor-pdbqt demo_cypa_kras/receptor/CypA_KRAS_G12V_8TBM_ph7.4.pdbqt \
+  --box-center 2.856 -13.017 -32.059 --top-n 12 \
+  --output-dir synthi_validated --output synthi_congeneric_report.json
 ```
 
 ### 4. Standalone Docking & Verification Tests
@@ -120,18 +135,21 @@ pytest -v tests/test_oligo_macs.py
 ## 🔬 Verified Demonstration Outputs
 
 ![Permeability-Constrained CypA:KRAS(G12V) Macrocycle Optimization](demo_cypa_kras/figures/fig5_permeability_pareto_and_3d_lead.png)
+![SynthI × Oligo-Macs × MetaDock Benchmark](demo_cypa_kras/figures/fig6_synthi_vs_oligomacs_benchmark.png)
 
-| Pipeline / Target | Sequence / Formula | Permeability (`HBD` / `cLogP` / `N+O` / `metadock`) | AutoDock Vina 1.2 Affinity | OpenMM Aqueous Strain ($\varepsilon=78.5$) | Clashes |
+| Pipeline / Target | Sequence / Design | Permeability (`HBD` / `cLogP` / `N+O` / `metadock`) | AutoDock Vina 1.2 Affinity | OpenMM Aqueous Strain ($\varepsilon=78.5$) | Clashes |
 |---|---|---|---|---|---|
 | **3-Mer ($M^{\text{pro}}$)** (`demo_pipeline/`) | `cyclo[BEN2-BGLY-AGLY]` (`247.25 Da`, `'acb'`) | `2.74M` triples in `0.10 s` (gap `0.588 Å`) | **`-7.37 kcal/mol`** | **`1.74 kcal/mol`** | **0** |
 | **5-Mer ($M^{\text{pro}}$)** (`demo_5mer/`) | `cyclo[BEN2-AGLY-BGLY-SAR-AGLY]` (`375.39 Da`) | `5.27B` 5-tuples in `3.76 s` (gap `0.239 Å`) | **`-8.90 kcal/mol`** | **`7.51 kcal/mol`** | **0** |
-| **CypA : KRAS(G12V) Control** (`8TBM`) | **RMC-7977** (`ZNI`, `865.1 Da`, 62 hvy) | **`HBD=2`**, `cLogP=5.38`, `N+O=14`, `Bar85_AIM=9.04` (**`GREEN`**) | **`-15.01`** crystal / **`-15.40`** opt / **`-15.71`** redock (`0.34 Å` RMSD) | `14.09 kcal/mol` | **0** |
-| **Low-HBD GREEN Lead #1** (`permeable_validated/`) | `cyclo[NAP2-dPPR-dNAP1-OXO-PRO]` (`775.9 Da`, 58 hvy) | **`HBD=2`**, **`cLogP=4.65`**, **`N+O=11`**, `Bar85_eq=10.33` (**`GREEN`**) | **`-14.65`** blind `exh=8` / **`-15.72`** opt (`LE=0.271`; B:53/C:58) | `25.74 kcal/mol` | **0** |
-| **Low-HBD GREEN Lead #2 (Stereo Cliff)** | `cyclo[NAP2-dPPR-NAP1-OXO-PRO]` (`775.9 Da`, 58 hvy) | **`HBD=2`**, **`cLogP=4.65`**, **`N+O=11`**, **`Bar85_eq=8.44`** (**`GREEN`**) | **`-12.19`** blind / **`-14.64`** opt (B:72/C:71) | `29.03 kcal/mol` | **0** |
-| **Low-HBD GREEN Lead #3 (Low Strain)** | `cyclo[NAP2-dPPR-dNAP1-OXO-FPR]` (`793.9 Da`, 59 hvy) | **`HBD=2`**, **`cLogP=4.60`**, **`N+O=11`**, `Bar85_eq=10.01` (**`GREEN`**) | **`-11.25`** blind / **`-14.16`** opt (B:62/C:58) | **`16.64 kcal/mol`** | **0** |
-| **Low-HBD GREEN Lead #4 (Lowest Barrier)** | `cyclo[dNAP2-dTIC-dNAP1-IDC-SAR]` (`769.9 Da`, 58 hvy) | **`HBD=2`**, **`cLogP=5.13`**, **`N+O=10`**, **`Bar85_eq=7.87`** (**`GREEN`**) | **`-11.96`** blind / **`-13.91`** opt (`T=4`; B:39/C:54) | `30.12 kcal/mol` | **0** |
-| **Zero-HBD Proof-of-Concept** | `cyclo[NMe-NAP2-NMBEN3-NMe-dNAP1-PRO-SAR]` (`723.9 Da`) | **`HBD=0`**, **`cLogP=5.17`**, **`N+O=10`**, `3D-PSA=97 Å²` (**`GREEN`**) | **`-10.55`** blind / **`-11.71`** opt (`T=4`; B:51/C:61) | `19.74 kcal/mol` | **0** |
-| **Prior Unconstrained Lead #1 (Reference)** | `cyclo[NAP2-dNAP1-NAP2-dNAP1-BGLY]` (`860.0 Da`, 65 hvy) | `HBD=5`, `cLogP=7.03`, `N+O=10` (**`RED`** — high HBD + lipophilic trap) | **`-14.82`** blind `exh=8` / **`-15.44`** opt (B:72/C:89) | **`15.37 kcal/mol`** | **0** |
+| **CypA : KRAS(G12V) Control** (`8TBM`) | **RMC-7977** (`ZNI`, `865.1 Da`, 62 hvy) | **`HBD=2`**, `cLogP=5.38`, `N+O=14`, `Bar85_AIM=9.04` (**`GREEN`**) | **`-15.01`** xtal / **`-15.40`** opt / **`-15.71`** redock (`0.34 Å`) | `14.09 kcal/mol` | **0** |
+| **SynthI Positive Control (`MC_1441`)** | **RMC-6236** (`Indole\|Piperazic\|2-Me-cPr`, `811 Da`) | `HBD=2`, `cLogP=5.61`, `N+O=13`, `Bar85_eq=9.26` (`RED` trap) | **`-14.32`** inplace / **`-14.72`** opt (`LE=0.254`; B:53/C:78) | **`13.94 kcal/mol`** | **0** |
+| **SynthI Synergy #1 (`MC_1511`)** | `7-Azaindole \| Nipecotic (18-ring) \| Oxabicyclo` | **`HBD=1`**, **`cLogP=4.98`**, `N+O=14`, **`Bar85_eq=8.50`** (**`GREEN`**) | **`-14.56`** inplace / **`-14.82`** opt (`LE=0.247`; B:56/C:72) | **`5.49 kcal/mol`** | **0** |
+| **SynthI LE/Perm #1 (`MC_1599`)** | `Benzothiophene \| L-Azetidine (17-ring) \| Oxabicyclo` | **`HBD=1`**, **`cLogP=5.19`**, **`N+O=12`**, **`Bar85_eq=7.83`** (**`GREEN`**) | **`-14.41`** inplace / **`-14.68`** opt (**`LE=0.262`**; B:53/C:67) | **`10.04 kcal/mol`** | **0** |
+| **SynthI Affinity #1 (`MC_1501`)** | `7-Azaindole \| Piperazic (18-ring) \| Oxabicyclo` | **`HBD=2`**, **`cLogP=4.24`**, `N+O=15`, `Bar85_eq=9.36` (**`GREEN`**) | **`-14.91`** inplace / **`-15.19`** opt (`LE=0.253`; B:57/C:78) | **`7.02 kcal/mol`** | **0** |
+| **De Novo Oligo-Macs GREEN #1** | `cyclo[NAP2-dPPR-dNAP1-OXO-PRO]` (`775.9 Da`, 58 hvy) | **`HBD=2`**, **`cLogP=4.65`**, **`N+O=11`**, `Bar85_eq=10.33` (**`GREEN`**) | **`-14.65`** blind `exh=8` / **`-15.72`** opt (**`LE=0.271`**; B:53/C:58) | `25.74 kcal/mol` | **0** |
+| **De Novo Oligo-Macs GREEN #2** | `cyclo[NAP2-dPPR-NAP1-OXO-PRO]` *(stereo cliff)* | **`HBD=2`**, **`cLogP=4.65`**, **`N+O=11`**, **`Bar85_eq=8.44`** (**`GREEN`**) | **`-12.19`** blind / **`-14.64`** opt (B:72/C:71) | `29.03 kcal/mol` | **0** |
+| **De Novo Oligo-Macs GREEN #3** | `cyclo[NAP2-dPPR-dNAP1-OXO-FPR]` (`793.9 Da`) | **`HBD=2`**, **`cLogP=4.60`**, **`N+O=11`**, `Bar85_eq=10.01` (**`GREEN`**) | **`-11.25`** blind / **`-14.16`** opt (B:62/C:58) | **`16.64 kcal/mol`** | **0** |
+| **De Novo Oligo-Macs GREEN #4** | `cyclo[dNAP2-dTIC-dNAP1-IDC-SAR]` (`769.9 Da`) | **`HBD=2`**, **`cLogP=5.13`**, **`N+O=10`**, **`Bar85_eq=7.87`** (**`GREEN`**) | **`-11.96`** blind / **`-13.91`** opt (`T=4`; B:39/C:54) | `30.12 kcal/mol` | **0** |
 
 ---
 

@@ -700,6 +700,427 @@ def cmd_validate(args: argparse.Namespace) -> int:
     return 0
 
 
+def restore_bioactive_stereochemistry(
+    flat_smiles: str,
+    template_mol: Optional[Chem.Mol] = None,
+    max_isomers: int = 2,
+) -> List[str]:
+    """Restore conserved chiral centers from a crystal template via rdFMCS, or enumerate stereoisomers.
+
+    Crucial when docking external libraries (e.g. SynthI) whose SMILES omit ``@``/``@@`` stereochemistry.
+    """
+    from rdkit.Chem import rdFMCS
+    try:
+        from rdkit.Chem.rdEnumerateStereoisomers import EnumerateStereoisomers, StereoEnumerationOptions
+    except ImportError:
+        from rdkit.Chem.EnumerateStereoisomers import EnumerateStereoisomers, StereoEnumerationOptions
+
+    mol = Chem.MolFromSmiles(flat_smiles)
+    if mol is None:
+        return []
+    unassigned = [idx for idx, lbl in Chem.FindMolChiralCenters(mol, includeUnassigned=True) if lbl == "?"]
+    if not unassigned:
+        return [Chem.MolToSmiles(mol, isomericSmiles=True)]
+
+    if template_mol is not None:
+        mcs = rdFMCS.FindMCS([template_mol, mol], ringMatchesRingOnly=True, completeRingsOnly=False, timeout=2)
+        if mcs.numAtoms >= 10:
+            patt = Chem.MolFromSmarts(mcs.smartsString)
+            t_match = template_mol.GetSubstructMatch(patt)
+            m_match = mol.GetSubstructMatch(patt)
+            if t_match and m_match:
+                t_cip = dict(Chem.FindMolChiralCenters(template_mol, includeUnassigned=False))
+                t_map = {m_idx: t_cip[t_idx] for t_idx, m_idx in zip(t_match, m_match) if t_idx in t_cip}
+                if t_map:
+                    opts = StereoEnumerationOptions(tryEmbedding=False, unique=True, maxIsomers=64)
+                    isos = list(EnumerateStereoisomers(mol, options=opts))
+                    kept = []
+                    for iso in isos:
+                        Chem.AssignStereochemistry(iso, force=True, cleanIt=True)
+                        cip = dict(Chem.FindMolChiralCenters(iso, includeUnassigned=False))
+                        if all(cip.get(idx) == lbl for idx, lbl in t_map.items()):
+                            kept.append(Chem.MolToSmiles(iso, isomericSmiles=True))
+                    if kept:
+                        return kept[:max_isomers]
+
+    opts = StereoEnumerationOptions(tryEmbedding=False, unique=True, maxIsomers=max_isomers)
+    return [Chem.MolToSmiles(iso, isomericSmiles=True) for iso in EnumerateStereoisomers(mol, options=opts)]
+
+
+def cmd_screen_csv(args: argparse.Namespace) -> int:
+    """Screen any external CSV library (e.g. SynthI) with stereochemistry restoration, Vina, and metadock."""
+    import csv
+
+    t0 = time.perf_counter()
+    in_path = Path(args.input)
+    template_mol = None
+    if args.stereo_template_sdf:
+        tm = Chem.SDMolSupplier(str(args.stereo_template_sdf), removeHs=False)[0]
+        if tm is not None:
+            template_mol = Chem.RemoveHs(tm)
+            Chem.AssignStereochemistryFrom3D(template_mol)
+
+    cands: List[Dict[str, Any]] = []
+    with open(in_path, newline="") as f:
+        reader = csv.DictReader(f)
+        for idx, row in enumerate(reader):
+            smi_raw = (row.get(args.smiles_col) or "").strip()
+            if not smi_raw:
+                continue
+            cid = (row.get(args.id_col) or f"mol_{idx+1}").strip()
+            isos = restore_bioactive_stereochemistry(
+                smi_raw,
+                template_mol=template_mol,
+                max_isomers=int(args.max_stereo_isomers),
+            )
+            if not isos:
+                continue
+            for iso_i, iso_smi in enumerate(isos):
+                props = compute_bro5_properties(iso_smi)
+                name = cid if len(isos) == 1 else f"{cid}_iso{iso_i+1}"
+                meta = {k: v for k, v in row.items() if k not in (args.smiles_col,)}
+                cands.append({
+                    "name": name,
+                    "parent_id": cid,
+                    "smiles": iso_smi,
+                    "raw_smiles": smi_raw,
+                    "props": props,
+                    "meta": meta,
+                })
+            if len(cands) >= int(args.limit):
+                cands = cands[: int(args.limit)]
+                break
+
+    print(f"Prepared {len(cands)} stereo-restored library entries from {in_path.name}...", flush=True)
+    worker_cfg = {
+        "receptor_pdbqt": str(args.receptor_pdbqt),
+        "receptor_pdb": str(args.receptor_pdb),
+        "box_center": [float(x) for x in args.box_center],
+        "box_size": [float(x) for x in args.box_size],
+        "cpus_per_worker": int(args.cpus_per_worker),
+        "seed": int(args.seed),
+        "num_confs": int(args.num_confs),
+        "max_clusters": int(args.max_clusters),
+        "rmsd_cutoff": 0.8,
+        "energy_window": 8.0,
+        "embed_timeout_s": 15,
+        "exhaustiveness": int(args.exhaustiveness),
+        "max_evals": int(args.max_evals),
+    }
+
+    raw_results: List[Dict[str, Any]] = []
+    ctx = mp.get_context("spawn")
+    with ProcessPoolExecutor(
+        max_workers=int(args.workers),
+        mp_context=ctx,
+        initializer=_init_dock_worker,
+        initargs=(worker_cfg,),
+    ) as ex:
+        futs = {ex.submit(_dock_worker_task, c): c for c in cands}
+        done = 0
+        for fut in as_completed(futs):
+            done += 1
+            rec = fut.result()
+            if rec is None:
+                continue
+            p = rec["props"]
+            rec["ligand_efficiency"] = round(-rec["vina_kcal"] / max(1, p["heavy_atoms"]), 4)
+            raw_results.append(rec)
+            if done % 10 == 0 or rec["vina_kcal"] <= -12.5:
+                ch = rec["per_chain_contacts"]
+                ch_str = "/".join(f"{k}:{v}" for k, v in sorted(ch.items()))
+                m = rec.get("meta", {})
+                tag = f"{m.get('core_family','')}|{m.get('peptide','')}" if m.get("core_family") else ""
+                print(
+                    f"[{done:3d}/{len(cands)}] {rec['name']:18s} {tag:38s} Vina={rec['vina_kcal']:6.2f} "
+                    f"(LE={rec['ligand_efficiency']:.3f}, T={rec['torsdof']}) HBD={p['hbd']} "
+                    f"cLogP={p['clogp']:4.2f} MW={p['mw']:5.1f} {ch_str} cl={rec['heavy_clashes']}",
+                    flush=True,
+                )
+            if done % 10 == 0:
+                Path(args.output).parent.mkdir(parents=True, exist_ok=True)
+                Path(args.output).write_text(json.dumps({"partial_count": done, "candidates": sorted(raw_results, key=lambda r: r["vina_kcal"])}, indent=2))
+
+    # Deduplicate to best stereoisomer per parent_id
+    best_by_parent: Dict[str, Dict[str, Any]] = {}
+    for r in raw_results:
+        pid = r["parent_id"]
+        if pid not in best_by_parent or r["vina_kcal"] < best_by_parent[pid]["vina_kcal"]:
+            best_by_parent[pid] = r
+    results = sorted(best_by_parent.values(), key=lambda r: r["vina_kcal"])
+
+    # Score Top K (by affinity + top by LE) with metadock 3D IMM1-GB physics
+    top_k = min(int(args.perm_top_k), len(results))
+    if top_k > 0:
+        le_top = sorted(results, key=lambda r: -r["ligand_efficiency"])[:15]
+        to_score_map = {r["name"]: r for r in results[:top_k]}
+        for r in le_top:
+            to_score_map.setdefault(r["name"], r)
+        perm_map = score_permeability_batch(
+            [{"id": r["name"], "smiles": r["smiles"]} for r in to_score_map.values()],
+            charge_mode="mmff",
+            n_confs=8,
+            n_workers=int(args.workers),
+        )
+        for r in to_score_map.values():
+            if r["name"] in perm_map:
+                r["metadock_permeability"] = perm_map[r["name"]]
+
+    out_path = Path(args.output)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "input_csv": str(in_path),
+        "receptor_pdbqt": str(args.receptor_pdbqt),
+        "box_center": worker_cfg["box_center"],
+        "box_size": worker_cfg["box_size"],
+        "n_unique_parents": len(results),
+        "n_stereo_docked": len(raw_results),
+        "elapsed_s": round(time.perf_counter() - t0, 1),
+        "candidates": results,
+    }
+    out_path.write_text(json.dumps(payload, indent=2))
+    print(f"CSV screen complete ({len(results)} unique designs docked in {payload['elapsed_s']}s) -> {out_path}", flush=True)
+    return 0
+
+
+def _template_embed_congeneric(
+    smiles: str,
+    template_mol_3d: Chem.Mol,
+    seed: int = 42,
+) -> Optional[Chem.Mol]:
+    """Generate a bioactive-frame 3D pose for a congeneric macrocycle using rdFMCS + restrained MMFF94s.
+
+    Works smoothly even when endocyclic ring size changes (e.g., 18-ring -> 17-ring turn hops)
+    without hanging RDKit distance geometry: generates diverse ETKDGv3 conformers, aligns each
+    by heavy-atom MCS to the 3D crystal reference, selects the lowest-RMSD bioactive ring fold,
+    and runs a gentle tethered MMFF94s relaxation to snap conserved atoms onto the crystal frame.
+    """
+    from rdkit.Chem import rdFMCS, rdMolAlign
+
+    mol_2d = Chem.MolFromSmiles(smiles)
+    if mol_2d is None:
+        return None
+    mol = Chem.AddHs(mol_2d)
+
+    # Match heavy-atom MCS between crystal reference (no H) and target (no H)
+    ref_no_h = Chem.RemoveHs(template_mol_3d)
+    mcs = rdFMCS.FindMCS(
+        [ref_no_h, mol_2d],
+        ringMatchesRingOnly=False,
+        completeRingsOnly=False,
+        atomCompare=rdFMCS.AtomCompare.CompareAnyHeavyAtom,
+        bondCompare=rdFMCS.BondCompare.CompareAny,
+        timeout=3,
+    )
+    if mcs.numAtoms < 12:
+        return None
+    patt = Chem.MolFromSmarts(mcs.smartsString)
+    ref_match = ref_no_h.GetSubstructMatch(patt)
+    tgt_match = mol_2d.GetSubstructMatch(patt)
+    if not ref_match or not tgt_match:
+        return None
+
+    # Generate 40 diverse macrocycle folds and pick the closest match to the crystal bioactive fold
+    ep = AllChem.ETKDGv3()
+    ep.useMacrocycleTorsions = True
+    ep.useRandomCoords = True
+    ep.maxIterations = 100
+    ep.numThreads = 0
+    ep.randomSeed = seed
+    if hasattr(ep, "timeout"):
+        ep.timeout = 8
+    cids = [c for c in AllChem.EmbedMultipleConfs(mol, numConfs=40, params=ep) if c >= 0]
+    if not cids:
+        return None
+    AllChem.MMFFOptimizeMoleculeConfs(mol, numThreads=0, maxIters=150, mmffVariant="MMFF94s")
+
+    # Map heavy-atom indices (mol has heavy atoms 0..n_heavy-1 identical to mol_2d)
+    atom_map = list(zip(tgt_match, ref_match))
+    best_cid = -1
+    best_rmsd = float("inf")
+    for conf in mol.GetConformers():
+        cid = conf.GetId()
+        rmsd = rdMolAlign.AlignMol(mol, ref_no_h, prbCid=cid, refCid=0, atomMap=atom_map)
+        if rmsd < best_rmsd:
+            best_rmsd = rmsd
+            best_cid = cid
+
+    single = Chem.Mol(mol)
+    single.RemoveAllConformers()
+    single.AddConformer(Chem.Conformer(mol.GetConformer(best_cid)), assignId=True)
+
+    # Snap matched MCS heavy atoms directly to the crystal bioactive frame and relax unmapped atoms via restrained MMFF94s
+    mp = AllChem.MMFFGetMoleculeProperties(single, mmffVariant="MMFF94s")
+    if mp is not None:
+        ref_conf = ref_no_h.GetConformer(0)
+        s_conf = single.GetConformer(0)
+        # Iteratively blend matched heavy atoms into exact crystal coordinates while relaxing bonds/angles/H
+        for w_ref, max_disp, k_force in ((0.6, 0.30, 80.0), (0.9, 0.15, 150.0)):
+            for t_idx, r_idx in atom_map:
+                p_t = np.array(s_conf.GetAtomPosition(t_idx))
+                p_r = np.array(ref_conf.GetAtomPosition(r_idx))
+                p_new = (1.0 - w_ref) * p_t + w_ref * p_r
+                s_conf.SetAtomPosition(t_idx, [float(p_new[0]), float(p_new[1]), float(p_new[2])])
+            ff = AllChem.MMFFGetMoleculeForceField(single, mp, confId=0)
+            for t_idx, _ in atom_map:
+                ff.MMFFAddPositionConstraint(t_idx, max_disp, k_force)
+            ff.Minimize(maxIts=300)
+        rdMolAlign.AlignMol(single, ref_no_h, prbCid=0, refCid=0, atomMap=atom_map)
+    return single
+
+
+def cmd_validate_congeneric(args: argparse.Namespace) -> int:
+    """Validate congeneric macrocycles via MCS template placement + OpenMM 10A refinement + Vina + metadock."""
+    import csv
+
+    t0 = time.perf_counter()
+    in_path = Path(args.input)
+    template_mol = Chem.SDMolSupplier(str(args.template_sdf), removeHs=False)[0]
+    if template_mol is None:
+        print(f"Error: failed to load template SDF {args.template_sdf}", file=sys.stderr)
+        return 1
+    template_no_h = Chem.RemoveHs(template_mol)
+    Chem.AssignStereochemistryFrom3D(template_no_h)
+
+    rows: List[Dict[str, Any]] = []
+    if in_path.suffix.lower() == ".csv":
+        with open(in_path, newline="") as f:
+            for row in csv.DictReader(f):
+                rows.append(row)
+    else:
+        data = json.loads(in_path.read_text())
+        rows = data if isinstance(data, list) else data.get("candidates", [])
+    rows = rows[: int(args.top_n)]
+
+    out_dir = Path(args.output_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    rec_pdbqt = Path(args.receptor_pdbqt)
+    rec_pdb = Path(args.receptor_pdb)
+    box_center = [float(x) for x in args.box_center]
+    box_size = [float(x) for x in args.box_size]
+    report_path = Path(args.output)
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+
+    # Restore stereochemistry first so metadock & 3D embedding use exact bioactive stereocenters
+    prepped: List[Dict[str, Any]] = []
+    for idx, r in enumerate(rows, 1):
+        cid = str(r.get("id", r.get("parent_id", r.get("name", f"mol_{idx}"))))
+        raw_smi = str(r.get("smiles", "")).strip()
+        if not raw_smi:
+            continue
+        isos = restore_bioactive_stereochemistry(raw_smi, template_mol=template_no_h, max_isomers=1)
+        iso_smi = isos[0] if isos else raw_smi
+        prepped.append({"id": cid, "smiles": iso_smi, "raw_smiles": raw_smi, "meta": r})
+
+    perm_map = score_permeability_batch(
+        [{"id": p["id"], "smiles": p["smiles"]} for p in prepped],
+        charge_mode="mmff",
+        n_confs=12,
+        n_workers=4,
+    )
+
+    validated: List[Dict[str, Any]] = []
+    for idx, item in enumerate(prepped, 1):
+        name = item["id"]
+        smi = item["smiles"]
+        meta = item["meta"]
+        print(f"\n=== Template-Guided Validation [{idx}/{len(prepped)}]: {name} ({meta.get('core_family','')}|{meta.get('peptide','')}|{meta.get('cap','')}) ===", flush=True)
+
+        placed = _template_embed_congeneric(smi, template_mol, seed=42)
+        if placed is None:
+            print(f"  SKIP {name}: MCS template placement failed.", flush=True)
+            continue
+
+        # Score pre-OpenMM template-aligned pose in Vina
+        try:
+            pre_inplace, pre_opt, _ = _score_vina_post_openmm(rec_pdbqt, placed, box_center, box_size)
+        except Exception:
+            pre_inplace, pre_opt = 0.0, 0.0
+        torsdof = int(compute_bro5_properties(smi)["rot_bonds"])
+
+        # Standard 10 A flexible-pocket OpenMM refinement directly from MCS template frame
+        # (AMBER ff14SB + OpenFF Sage 2.2 + NAGL AM1-BCC relaxes both macrocycle ring & 10A pocket)
+        refined_sdf = out_dir / f"{idx:02d}_{name}_openmm_refined.sdf"
+        complex_pdb = out_dir / f"{idx:02d}_{name}_complex.pdb"
+        ref_res = refine_complex_openmm(
+            receptor_pdb=rec_pdb,
+            docked_mol=placed,
+            out_refined_sdf=refined_sdf,
+            out_refined_complex_pdb=complex_pdb,
+            flexible_pocket_radius_nm=1.0,
+        )
+        ref_mol = ref_res["refined_mol"]
+        e_opt_pre = (pre_opt,)
+
+        # Post-OpenMM Vina rescoring & same-forcefield OpenFF Sage 2.2 aqueous (eps=78.5) strain
+        vina_inplace, vina_opt, vina_opt_inter = _score_vina_post_openmm(rec_pdbqt, ref_mol, box_center, box_size)
+        strain_decomp = _compute_openff_aqueous_strain(ref_mol, dielectric=78.5)
+        aq_strain = float(strain_decomp["total_aqueous_strain_kcal"])
+
+        inter_post = ref_res["interactions"]
+        props = compute_bro5_properties(smi)
+        perm = perm_map.get(name, {})
+
+        rec_out = {
+            "rank": idx,
+            "id": name,
+            "track": meta.get("track", ""),
+            "core_family": meta.get("core_family", ""),
+            "core_name": meta.get("core_name", ""),
+            "peptide": meta.get("peptide", ""),
+            "cap": meta.get("cap", ""),
+            "smiles": smi,
+            "properties": props,
+            "torsdof": torsdof,
+            "pre_openmm_vina_opt_kcal": round(float(e_opt_pre[0]), 3),
+            "post_openmm_vina_inplace_kcal": round(vina_inplace, 3),
+            "post_openmm_vina_opt_kcal": round(vina_opt, 3),
+            "post_openmm_vina_opt_inter_kcal": round(vina_opt_inter, 3),
+            "ligand_efficiency_opt": round(-vina_opt / props["heavy_atoms"], 4),
+            "openmm_refinement": {
+                "ligand_rmsd_A": round(float(ref_res["ligand_shift_rmsd_A"]), 3),
+                "complex_energy_init_kcal": round(float(ref_res["complex_energy_init_kcal"]), 1),
+                "complex_energy_final_kcal": round(float(ref_res["complex_energy_final_kcal"]), 1),
+                "charge_method": str(ref_res["charge_method"]),
+            },
+            "aqueous_strain_kcal": aq_strain,
+            "strain_decomp": strain_decomp,
+            "contacts_le_4p0A": inter_post["per_chain_contacts_le_4p0A"],
+            "hbonds_le_3p5A": inter_post["per_chain_hbonds_le_3p5A"],
+            "heavy_clashes_lt_2p5A": int(inter_post["heavy_clashes_lt_2p5A"]),
+            "metadock_permeability": perm,
+            "refined_sdf": str(refined_sdf),
+            "complex_pdb": str(complex_pdb),
+        }
+        validated.append(rec_out)
+        print(
+            f"  DONE {name}: pre_opt={rec_out['pre_openmm_vina_opt_kcal']:.2f} | post_inplace={vina_inplace:.2f} | "
+            f"post_opt={vina_opt:.2f} (LE={rec_out['ligand_efficiency_opt']:.3f}) | aq_strain={aq_strain:.2f} | "
+            f"HBD={props['hbd']} cLogP={props['clogp']:.2f} N+O={props['n_plus_o']} "
+            f"BarEq={perm.get('bar85_aimnet2_equiv_kcal')} ({perm.get('traffic_light_calibrated')}) | "
+            f"cl={rec_out['heavy_clashes_lt_2p5A']} | B/C={rec_out['contacts_le_4p0A'].get('B',0)}/{rec_out['contacts_le_4p0A'].get('C',0)}",
+            flush=True,
+        )
+
+        ranked = sorted(validated, key=lambda r: r["post_openmm_vina_opt_kcal"])
+        for new_rank, r in enumerate(ranked, 1):
+            r["rank"] = new_rank
+        report_path.write_text(
+            json.dumps(
+                {
+                    "template_sdf": str(args.template_sdf),
+                    "target_receptor_pdb": str(rec_pdb),
+                    "elapsed_s": round(time.perf_counter() - t0, 1),
+                    "validated_congeneric": ranked,
+                },
+                indent=2,
+            )
+        )
+
+    print(f"\nTemplate-guided validation complete ({len(validated)} designs in {time.perf_counter() - t0:.1f}s) -> {report_path}", flush=True)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="python -m oligo_macs.workflow",
@@ -715,6 +1136,42 @@ def build_parser() -> argparse.ArgumentParser:
     pa.add_argument("--n-confs", type=int, default=8)
     pa.add_argument("--workers", type=int, default=4)
     pa.set_defaults(func=cmd_audit)
+
+    # screen-csv
+    ps = sub.add_parser("screen-csv", help="Screen an external CSV library (e.g., SynthI) with stereo restore, Vina, and metadock.")
+    ps.add_argument("--input", required=True, help="Input CSV file with SMILES.")
+    ps.add_argument("--smiles-col", default="smiles")
+    ps.add_argument("--id-col", default="id")
+    ps.add_argument("--stereo-template-sdf", default=None, help="Optional reference crystal SDF for MCS stereochemistry restoration.")
+    ps.add_argument("--max-stereo-isomers", type=int, default=1, help="Max residual stereoisomers per flat SMILES.")
+    ps.add_argument("--receptor-pdb", required=True)
+    ps.add_argument("--receptor-pdbqt", required=True)
+    ps.add_argument("--box-center", nargs=3, type=float, required=True)
+    ps.add_argument("--box-size", nargs=3, type=float, default=[20.0, 26.0, 18.0])
+    ps.add_argument("--limit", type=int, required=True, help="Max total stereo-restored entries to dock.")
+    ps.add_argument("--num-confs", type=int, default=16)
+    ps.add_argument("--max-clusters", type=int, default=3)
+    ps.add_argument("--exhaustiveness", type=int, default=4)
+    ps.add_argument("--max-evals", type=int, default=15000)
+    ps.add_argument("--workers", type=int, default=4)
+    ps.add_argument("--cpus-per-worker", type=int, default=2)
+    ps.add_argument("--perm-top-k", type=int, default=40)
+    ps.add_argument("--seed", type=int, default=42)
+    ps.add_argument("--output", required=True)
+    ps.set_defaults(func=cmd_screen_csv)
+
+    # validate-congeneric
+    pvc = sub.add_parser("validate-congeneric", help="MCS template-guided 3D placement + OpenMM 10A + Vina + metadock for reference-derived macrocycles.")
+    pvc.add_argument("--input", required=True, help="Input CSV or JSON of congeneric designs.")
+    pvc.add_argument("--template-sdf", required=True, help="3D crystal ligand SDF in receptor frame (e.g., 8TBM RMC-7977).")
+    pvc.add_argument("--receptor-pdb", required=True)
+    pvc.add_argument("--receptor-pdbqt", required=True)
+    pvc.add_argument("--box-center", nargs=3, type=float, required=True)
+    pvc.add_argument("--box-size", nargs=3, type=float, default=[20.0, 26.0, 18.0])
+    pvc.add_argument("--top-n", type=int, required=True)
+    pvc.add_argument("--output-dir", required=True)
+    pvc.add_argument("--output", required=True)
+    pvc.set_defaults(func=cmd_validate_congeneric)
 
     # evolve
     pe = sub.add_parser("evolve", help="Run permeability-constrained SAR/stereo/N-Me evolution.")
@@ -746,7 +1203,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     # validate
     pv = sub.add_parser("validate", help="Full exh=8 blind Vina + OpenMM + strain + metadock validation.")
-    pv.add_argument("--input", required=True, help="Input candidates JSON (e.g., from evolve).")
+    pv.add_argument("--input", required=True, help="Input candidates JSON (e.g., from evolve or screen-csv).")
     pv.add_argument("--receptor-pdb", required=True)
     pv.add_argument("--receptor-pdbqt", required=True)
     pv.add_argument("--box-center", nargs=3, type=float, required=True)
