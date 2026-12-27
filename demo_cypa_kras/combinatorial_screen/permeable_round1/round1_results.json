@@ -1,0 +1,4641 @@
+[
+  {
+    "name": "NAP2-dPPR-dNAP1-OXO-PRO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "NAP1",
+      "OXO",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "formula": "C47H45N5O6",
+      "mw": 775.9060000000002,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.20000000000002,
+      "clogp": 4.654700000000004,
+      "fsp3": 0.3191489361702128,
+      "rot_bonds": 5,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -14.923,
+    "inter_kcal": -19.285,
+    "torsdof": 5,
+    "dmmff_kcal": 1.92,
+    "contacts_B": 66,
+    "contacts_C": 62,
+    "hbonds_B": 3,
+    "hbonds_C": 2,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 23.16,
+      "bar100_mmff": 15.91,
+      "trap_mmff": 0.35,
+      "hct_asym1": -31.35,
+      "min_3d_psa": 130.0,
+      "hbd_q2b_max": 0.0852,
+      "imhb_tight_mem": 0.11,
+      "sasa_hbdH_mem": 0.0
+    }
+  },
+  {
+    "name": "NAP2-NMBEN3-dNAP1-PRO-SAR",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMBEN3",
+      "NAP1",
+      "PRO",
+      "SAR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N(C)c2cccc(c2)C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C1=O",
+    "props": {
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N(C)c2cccc(c2)C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C1=O",
+      "formula": "C42H41N5O5",
+      "mw": 695.82,
+      "heavy_atoms": 52,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 4.487400000000004,
+      "fsp3": 0.2619047619047619,
+      "rot_bonds": 4,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -13.404,
+    "inter_kcal": -16.539,
+    "torsdof": 4,
+    "dmmff_kcal": 2.58,
+    "contacts_B": 44,
+    "contacts_C": 50,
+    "hbonds_B": 2,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 24.27,
+      "bar100_mmff": 15.83,
+      "trap_mmff": 0.03,
+      "hct_asym1": -31.94,
+      "min_3d_psa": 121.2,
+      "hbd_q2b_max": 0.0905,
+      "imhb_tight_mem": 0.01,
+      "sasa_hbdH_mem": 5.2
+    }
+  },
+  {
+    "name": "NAP2-dTIC-dNAP1-IDC-SAR",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "NAP1",
+      "IDC",
+      "SAR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+    "props": {
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "formula": "C48H43N5O5",
+      "mw": 769.9020000000002,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 5.131200000000004,
+      "fsp3": 0.22916666666666666,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -12.078,
+    "inter_kcal": -14.902,
+    "torsdof": 4,
+    "dmmff_kcal": 2.73,
+    "contacts_B": 72,
+    "contacts_C": 67,
+    "hbonds_B": 2,
+    "hbonds_C": 0,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 20.6,
+      "bar100_mmff": 13.25,
+      "trap_mmff": 0.3,
+      "hct_asym1": -29.43,
+      "min_3d_psa": 116.5,
+      "hbd_q2b_max": 0.0861,
+      "imhb_tight_mem": 0.72,
+      "sasa_hbdH_mem": 3.0
+    }
+  },
+  {
+    "name": "NAP2-dPPR-dNAP1-FPR-SAR",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "NAP1",
+      "FPR",
+      "SAR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2C[C@H](F)C[C@H]2C1=O",
+    "props": {
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2C[C@H](F)C[C@H]2C1=O",
+      "formula": "C45H44FN5O5",
+      "mw": 753.8750000000001,
+      "heavy_atoms": 56,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 4.5435000000000025,
+      "fsp3": 0.3111111111111111,
+      "rot_bonds": 5,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -11.593,
+    "inter_kcal": -14.981,
+    "torsdof": 5,
+    "dmmff_kcal": 2.87,
+    "contacts_B": 61,
+    "contacts_C": 60,
+    "hbonds_B": 1,
+    "hbonds_C": 0,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 22.95,
+      "bar100_mmff": 15.52,
+      "trap_mmff": 0.37,
+      "hct_asym1": -31.27,
+      "min_3d_psa": 110.2,
+      "hbd_q2b_max": 0.0837,
+      "imhb_tight_mem": 0.75,
+      "sasa_hbdH_mem": 0.2
+    }
+  },
+  {
+    "name": "NAP2-dNMPHE-dNAP1-PRR-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMPHE",
+      "NAP1",
+      "PRR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2CCN(C2)C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H]1Cc1ccccc1",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2CCN(C2)C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H]1Cc1ccccc1",
+      "formula": "C46H45N5O6",
+      "mw": 763.8950000000003,
+      "heavy_atoms": 57,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 4.197200000000003,
+      "fsp3": 0.30434782608695654,
+      "rot_bonds": 6,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -10.587,
+    "inter_kcal": -14.3,
+    "torsdof": 6,
+    "dmmff_kcal": 2.05,
+    "contacts_B": 86,
+    "contacts_C": 36,
+    "hbonds_B": 1,
+    "hbonds_C": 2,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 22.64,
+      "bar100_mmff": 15.0,
+      "trap_mmff": 0.2,
+      "hct_asym1": -31.25,
+      "min_3d_psa": 130.7,
+      "hbd_q2b_max": 0.0852,
+      "imhb_tight_mem": 0.56,
+      "sasa_hbdH_mem": 1.8
+    }
+  },
+  {
+    "name": "NAP2-dNAP1-PPR-FPR-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NAP1",
+      "PPR",
+      "FPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@H]1Cc1ccc2ccccc2c1",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@H]1Cc1ccc2ccccc2c1",
+      "formula": "C47H44FN5O6",
+      "mw": 793.8959999999998,
+      "heavy_atoms": 59,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 4.602700000000004,
+      "fsp3": 0.3191489361702128,
+      "rot_bonds": 5,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -10.32,
+    "inter_kcal": -13.336,
+    "torsdof": 5,
+    "dmmff_kcal": 3.81,
+    "contacts_B": 98,
+    "contacts_C": 61,
+    "hbonds_B": 1,
+    "hbonds_C": 2,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 19.95,
+      "bar100_mmff": 13.26,
+      "trap_mmff": 0.35,
+      "hct_asym1": -28.25,
+      "min_3d_psa": 128.6,
+      "hbd_q2b_max": 0.0877,
+      "imhb_tight_mem": 1.0,
+      "sasa_hbdH_mem": 2.3
+    }
+  },
+  {
+    "name": "NAP2-NMBEN3-dNAP1-FPR-AZE",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMBEN3",
+      "NAP1",
+      "FPR",
+      "AZE"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2cccc1c2",
+      "formula": "C43H40FN5O5",
+      "mw": 725.8210000000003,
+      "heavy_atoms": 54,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 4.577900000000003,
+      "fsp3": 0.27906976744186046,
+      "rot_bonds": 4,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -10.168,
+    "inter_kcal": -12.545,
+    "torsdof": 4,
+    "dmmff_kcal": 1.74,
+    "contacts_B": 58,
+    "contacts_C": 71,
+    "hbonds_B": 2,
+    "hbonds_C": 1,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 20.8,
+      "bar100_mmff": 13.24,
+      "trap_mmff": 0.17,
+      "hct_asym1": -28.77,
+      "min_3d_psa": 116.1,
+      "hbd_q2b_max": 0.0846,
+      "imhb_tight_mem": 0.25,
+      "sasa_hbdH_mem": 2.5
+    }
+  },
+  {
+    "name": "NAP2-dNMPHE-dNAP1-PRO-AZE",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMPHE",
+      "NAP1",
+      "PRO",
+      "AZE"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCN2C(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H]1Cc1ccccc1",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCN2C(=O)[C@@H]2CCCN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H]1Cc1ccccc1",
+      "formula": "C45H45N5O5",
+      "mw": 735.8850000000003,
+      "heavy_atoms": 55,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 4.423000000000003,
+      "fsp3": 0.3111111111111111,
+      "rot_bonds": 6,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -10.097,
+    "inter_kcal": -13.639,
+    "torsdof": 6,
+    "dmmff_kcal": 4.64,
+    "contacts_B": 80,
+    "contacts_C": 33,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 19.27,
+      "bar100_mmff": 12.35,
+      "trap_mmff": 0.43,
+      "hct_asym1": -28.09,
+      "min_3d_psa": 109.2,
+      "hbd_q2b_max": 0.0822,
+      "imhb_tight_mem": 0.92,
+      "sasa_hbdH_mem": 1.3
+    }
+  },
+  {
+    "name": "NAP2-dNAP2-TIC-dIDC-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NAP2",
+      "TIC",
+      "IDC",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@H]1Cc1ccc2ccccc2c1",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@H]1Cc1ccc2ccccc2c1",
+      "formula": "C50H43N5O6",
+      "mw": 809.923,
+      "heavy_atoms": 61,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 5.190400000000005,
+      "fsp3": 0.24,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -9.673,
+    "inter_kcal": -11.934,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 30,
+    "contacts_C": 42,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 23.64,
+      "bar100_mmff": 15.51,
+      "trap_mmff": 0.41,
+      "hct_asym1": -32.61,
+      "min_3d_psa": 130.7,
+      "hbd_q2b_max": 0.0844,
+      "imhb_tight_mem": 0.0,
+      "sasa_hbdH_mem": 4.0
+    }
+  },
+  {
+    "name": "NAP2-dNAP1-TIC-dIDC-SAR",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NAP1",
+      "TIC",
+      "IDC",
+      "SAR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C1=O",
+    "props": {
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C1=O",
+      "formula": "C48H43N5O5",
+      "mw": 769.902,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 5.131200000000005,
+      "fsp3": 0.22916666666666666,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -9.54,
+    "inter_kcal": -11.771,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 41,
+    "contacts_C": 53,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 2,
+    "metadock_physics": {
+      "bar85_mmff": 21.2,
+      "bar100_mmff": 13.66,
+      "trap_mmff": 0.41,
+      "hct_asym1": -30.43,
+      "min_3d_psa": 120.4,
+      "hbd_q2b_max": 0.0903,
+      "imhb_tight_mem": 0.13,
+      "sasa_hbdH_mem": 4.5
+    }
+  },
+  {
+    "name": "NAP2-dNAP1-TIC-dIDC-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NAP1",
+      "TIC",
+      "IDC",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@H]1Cc1ccc2ccccc2c1",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@H]1Cc1ccc2ccccc2c1",
+      "formula": "C50H43N5O6",
+      "mw": 809.9229999999999,
+      "heavy_atoms": 61,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 5.190400000000005,
+      "fsp3": 0.24,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -9.509,
+    "inter_kcal": -11.733,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 33,
+    "contacts_C": 54,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 22.03,
+      "bar100_mmff": 14.3,
+      "trap_mmff": 0.28,
+      "hct_asym1": -30.73,
+      "min_3d_psa": 131.5,
+      "hbd_q2b_max": 0.0889,
+      "imhb_tight_mem": 0.0,
+      "sasa_hbdH_mem": 5.2
+    }
+  },
+  {
+    "name": "NAP2-dTIC-PPR-GAPT-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "GAPT",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CC(=O)N1C[C@H]2C[C@H]1C(=O)N1CCCC[C@H]1C(=O)N[C@@H](Cc1ccc3ccccc3c1)C(=O)N1Cc3ccccc3C[C@@H]1C(=O)N1C[C@@H](c3ccccc3)C[C@H]1C(=O)N2",
+    "props": {
+      "smiles": "CC(=O)N1C[C@H]2C[C@H]1C(=O)N1CCCC[C@H]1C(=O)N[C@@H](Cc1ccc3ccccc3c1)C(=O)N1Cc3ccccc3C[C@@H]1C(=O)N1C[C@@H](c3ccccc3)C[C@H]1C(=O)N2",
+      "formula": "C47H50N6O6",
+      "mw": 794.953,
+      "heavy_atoms": 59,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 139.44,
+      "clogp": 3.705600000000003,
+      "fsp3": 0.40425531914893614,
+      "rot_bonds": 3,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -9.426,
+    "inter_kcal": -11.63,
+    "torsdof": 4,
+    "dmmff_kcal": 2.07,
+    "contacts_B": 39,
+    "contacts_C": 38,
+    "hbonds_B": 0,
+    "hbonds_C": 2,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 20.65,
+      "bar100_mmff": 12.76,
+      "trap_mmff": 0.55,
+      "hct_asym1": -28.84,
+      "min_3d_psa": 129.3,
+      "hbd_q2b_max": 0.0848,
+      "imhb_tight_mem": 0.0,
+      "sasa_hbdH_mem": 4.3
+    }
+  },
+  {
+    "name": "NAP2-dTIC-PRO-dTIQ-IDC-FPR",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PRO",
+      "TIQ",
+      "IDC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCC[C@H]2C(=O)N2CCc3ccccc3[C@@H]2C(=O)N2c3ccccc3C[C@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCC[C@H]2C(=O)N2CCc3ccccc3[C@@H]2C(=O)N2c3ccccc3C[C@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C52H49FN6O6",
+      "mw": 872.998,
+      "heavy_atoms": 65,
+      "hbd": 1,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 130.65,
+      "clogp": 4.848100000000004,
+      "fsp3": 0.34615384615384615,
+      "rot_bonds": 2,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -9.181,
+    "inter_kcal": -10.254,
+    "torsdof": 2,
+    "dmmff_kcal": 2.65,
+    "contacts_B": 37,
+    "contacts_C": 37,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 25.73,
+      "bar100_mmff": 17.22,
+      "trap_mmff": 0.27,
+      "hct_asym1": -34.45,
+      "min_3d_psa": 123.5,
+      "hbd_q2b_max": 0.0804,
+      "imhb_tight_mem": 0.75,
+      "sasa_hbdH_mem": 0.5
+    }
+  },
+  {
+    "name": "NMe-BEN3-NAP2-NMe-dNAP1-GAPC-PIP",
+    "family": "F_NMe_Supermotif",
+    "seq": [
+      "BEN3",
+      "NAP2",
+      "NAP1",
+      "GAPC",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "smiles": "CC(=O)N1C[C@@H]2C[C@H]1C(=O)N1CCCC[C@H]1C(=O)N(C)c1cccc(c1)C(=O)N[C@@H](Cc1ccc3ccccc3c1)C(=O)N(C)[C@H](Cc1cccc3ccccc13)C(=O)N2",
+    "props": {
+      "smiles": "CC(=O)N1C[C@@H]2C[C@H]1C(=O)N1CCCC[C@H]1C(=O)N(C)c1cccc(c1)C(=O)N[C@@H](Cc1ccc3ccccc3c1)C(=O)N(C)[C@H](Cc1cccc3ccccc13)C(=O)N2",
+      "formula": "C48H50N6O6",
+      "mw": 806.9639999999999,
+      "heavy_atoms": 60,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 139.44,
+      "clogp": 4.866900000000003,
+      "fsp3": 0.3333333333333333,
+      "rot_bonds": 4,
+      "max_ring_size": 19
+    },
+    "vina_kcal": -9.079,
+    "inter_kcal": -11.732,
+    "torsdof": 5,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 76,
+    "contacts_C": 67,
+    "hbonds_B": 4,
+    "hbonds_C": 5,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 23.95,
+      "bar100_mmff": 14.91,
+      "trap_mmff": 0.13,
+      "hct_asym1": -32.34,
+      "min_3d_psa": 134.5,
+      "hbd_q2b_max": 0.0898,
+      "imhb_tight_mem": 0.33,
+      "sasa_hbdH_mem": 1.2
+    }
+  },
+  {
+    "name": "NMe-NAP2-dNAP1-NMe-B3PHE-FPR-OXO",
+    "family": "F_NMe_Supermotif",
+    "seq": [
+      "NAP2",
+      "NAP1",
+      "B3PHE",
+      "FPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)N(C)C(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)C[C@@H]1Cc1ccccc1",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)N(C)C(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)C[C@@H]1Cc1ccccc1",
+      "formula": "C48H48FN5O6",
+      "mw": 809.939,
+      "heavy_atoms": 60,
+      "hbd": 1,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 127.41,
+      "clogp": 5.020000000000004,
+      "fsp3": 0.3333333333333333,
+      "rot_bonds": 6,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -8.447,
+    "inter_kcal": -11.41,
+    "torsdof": 6,
+    "dmmff_kcal": 5.52,
+    "contacts_B": 40,
+    "contacts_C": 43,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 22.27,
+      "bar100_mmff": 14.87,
+      "trap_mmff": 0.52,
+      "hct_asym1": -30.5,
+      "min_3d_psa": 121.0,
+      "hbd_q2b_max": 0.0837,
+      "imhb_tight_mem": 0.0,
+      "sasa_hbdH_mem": 1.4
+    }
+  },
+  {
+    "name": "NAP2-NMBEN2-dNAP1-PIP-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMBEN2",
+      "NAP1",
+      "PIP",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2CCCCN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2ccccc21",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2CCCCN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2ccccc21",
+      "formula": "C45H43N5O6",
+      "mw": 749.8680000000004,
+      "heavy_atoms": 56,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 4.936700000000004,
+      "fsp3": 0.28888888888888886,
+      "rot_bonds": 4,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -8.414,
+    "inter_kcal": -10.382,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 63,
+    "contacts_C": 52,
+    "hbonds_B": 0,
+    "hbonds_C": 1,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 19.65,
+      "bar100_mmff": 12.13,
+      "trap_mmff": 0.37,
+      "hct_asym1": -27.33,
+      "min_3d_psa": 131.7,
+      "hbd_q2b_max": 0.0881,
+      "imhb_tight_mem": 0.49,
+      "sasa_hbdH_mem": 2.6
+    }
+  },
+  {
+    "name": "NAP2-dPPR-NMPHE-HUCP-FPR",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "NMPHE",
+      "HUCP",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2cccc(n2)CNC(=O)[C@@H]1Cc1ccccc1",
+    "props": {
+      "smiles": "CN1C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2cccc(n2)CNC(=O)[C@@H]1Cc1ccccc1",
+      "formula": "C46H45FN6O5",
+      "mw": 780.901,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 132.02,
+      "clogp": 4.5991000000000035,
+      "fsp3": 0.30434782608695654,
+      "rot_bonds": 5,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -8.201,
+    "inter_kcal": -10.598,
+    "torsdof": 5,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 21,
+    "contacts_C": 43,
+    "hbonds_B": 0,
+    "hbonds_C": 2,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 23.27,
+      "bar100_mmff": 14.99,
+      "trap_mmff": 0.45,
+      "hct_asym1": -31.22,
+      "min_3d_psa": 127.6,
+      "hbd_q2b_max": 0.087,
+      "imhb_tight_mem": 0.12,
+      "sasa_hbdH_mem": 4.7
+    }
+  },
+  {
+    "name": "NAP2-NMBEN3-dNAP1-FPR-PRO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMBEN3",
+      "NAP1",
+      "FPR",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2cccc1c2",
+      "formula": "C44H42FN5O5",
+      "mw": 739.8480000000003,
+      "heavy_atoms": 55,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 4.9680000000000035,
+      "fsp3": 0.29545454545454547,
+      "rot_bonds": 4,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -8.012,
+    "inter_kcal": -9.885,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 27,
+    "contacts_C": 43,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 19.85,
+      "bar100_mmff": 12.62,
+      "trap_mmff": 0.14,
+      "hct_asym1": -28.18,
+      "min_3d_psa": 114.7,
+      "hbd_q2b_max": 0.0864,
+      "imhb_tight_mem": 0.0,
+      "sasa_hbdH_mem": 0.0
+    }
+  },
+  {
+    "name": "NAP2-dPPR-dNAP1-PRR-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "NAP1",
+      "PRR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CC[C@H](C2)C(=O)N2C(=O)CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CC[C@H](C2)C(=O)N2C(=O)CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "formula": "C47H45N5O6",
+      "mw": 775.9060000000002,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 4.512200000000004,
+      "fsp3": 0.3191489361702128,
+      "rot_bonds": 5,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -8.012,
+    "inter_kcal": -10.353,
+    "torsdof": 5,
+    "dmmff_kcal": 1.4,
+    "contacts_B": 48,
+    "contacts_C": 100,
+    "hbonds_B": 2,
+    "hbonds_C": 4,
+    "clashes": 2,
+    "metadock_physics": {
+      "bar85_mmff": 22.66,
+      "bar100_mmff": 14.77,
+      "trap_mmff": 0.27,
+      "hct_asym1": -30.95,
+      "min_3d_psa": 130.1,
+      "hbd_q2b_max": 0.0835,
+      "imhb_tight_mem": 0.01,
+      "sasa_hbdH_mem": 0.6
+    }
+  },
+  {
+    "name": "NAP2-dTIC-PPR-HUCP-FPR",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "HUCP",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C46H43FN6O5",
+      "mw": 778.8849999999999,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 132.02,
+      "clogp": 4.482900000000003,
+      "fsp3": 0.30434782608695654,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -7.867,
+    "inter_kcal": -9.247,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 25,
+    "contacts_C": 26,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 24.12,
+      "bar100_mmff": 15.92,
+      "trap_mmff": 0.46,
+      "hct_asym1": -32.11,
+      "min_3d_psa": 123.0,
+      "hbd_q2b_max": 0.0891,
+      "imhb_tight_mem": 0.0,
+      "sasa_hbdH_mem": 0.0
+    }
+  },
+  {
+    "name": "NAP2-dTIC-dNAP1-IDC-BAZE",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "NAP1",
+      "IDC",
+      "BAZE"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC1C2",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC1C2",
+      "formula": "C49H43N5O5",
+      "mw": 781.9129999999999,
+      "heavy_atoms": 59,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13000000000001,
+      "clogp": 5.131200000000004,
+      "fsp3": 0.24489795918367346,
+      "rot_bonds": 4,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -7.845,
+    "inter_kcal": -9.68,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 42,
+    "contacts_C": 32,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 20.74,
+      "bar100_mmff": 13.78,
+      "trap_mmff": 0.36,
+      "hct_asym1": -29.5,
+      "min_3d_psa": 113.2,
+      "hbd_q2b_max": 0.0837,
+      "imhb_tight_mem": 1.0,
+      "sasa_hbdH_mem": 0.4
+    }
+  },
+  {
+    "name": "NAP2-PTANI-dNAP1-FPR-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "PTANI",
+      "NAP1",
+      "FPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1CN(c2ccccc2)C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)N1",
+    "props": {
+      "smiles": "O=C1CN(c2ccccc2)C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)N1",
+      "formula": "C44H40FN5O6",
+      "mw": 753.831,
+      "heavy_atoms": 56,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.20000000000002,
+      "clogp": 4.2512000000000025,
+      "fsp3": 0.2727272727272727,
+      "rot_bonds": 5,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -7.73,
+    "inter_kcal": -9.99,
+    "torsdof": 5,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 22,
+    "contacts_C": 41,
+    "hbonds_B": 0,
+    "hbonds_C": 1,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 21.09,
+      "bar100_mmff": 13.83,
+      "trap_mmff": 0.26,
+      "hct_asym1": -28.76,
+      "min_3d_psa": 128.7,
+      "hbd_q2b_max": 0.0851,
+      "imhb_tight_mem": 0.05,
+      "sasa_hbdH_mem": 0.2
+    }
+  },
+  {
+    "name": "NAP2-NMBEN2-dPPR-TIC-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "NMBEN2",
+      "PPR",
+      "TIC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2ccccc21",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2ccccc21",
+      "formula": "C47H44FN5O5",
+      "mw": 777.897,
+      "heavy_atoms": 58,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.34,
+      "clogp": 5.434500000000005,
+      "fsp3": 0.2978723404255319,
+      "rot_bonds": 3,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -7.669,
+    "inter_kcal": -9.014,
+    "torsdof": 3,
+    "dmmff_kcal": 2.64,
+    "contacts_B": 27,
+    "contacts_C": 34,
+    "hbonds_B": 0,
+    "hbonds_C": 1,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 19.02,
+      "bar100_mmff": 12.85,
+      "trap_mmff": 0.31,
+      "hct_asym1": -26.65,
+      "min_3d_psa": 104.9,
+      "hbd_q2b_max": 0.0792,
+      "imhb_tight_mem": 0.26,
+      "sasa_hbdH_mem": 0.0
+    }
+  },
+  {
+    "name": "NAP2-dTIC-dNAP2-IDC-SAR",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "NAP2",
+      "IDC",
+      "SAR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2ccc3ccccc3c2)C(=O)N2c3ccccc3C[C@H]2C1=O",
+    "props": {
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2ccc3ccccc3c2)C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "formula": "C48H43N5O5",
+      "mw": 769.9020000000002,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 5.131200000000004,
+      "fsp3": 0.22916666666666666,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -7.642,
+    "inter_kcal": -9.429,
+    "torsdof": 4,
+    "dmmff_kcal": 0.62,
+    "contacts_B": 66,
+    "contacts_C": 55,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 19.59,
+      "bar100_mmff": 12.35,
+      "trap_mmff": 0.39,
+      "hct_asym1": -27.66,
+      "min_3d_psa": 114.7,
+      "hbd_q2b_max": 0.0844,
+      "imhb_tight_mem": 0.04,
+      "sasa_hbdH_mem": 2.3
+    }
+  },
+  {
+    "name": "NAP2-dNMPHE-dNAP1-FPR-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMPHE",
+      "NAP1",
+      "FPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H]1Cc1ccccc1",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H]1Cc1ccccc1",
+      "formula": "C46H44FN5O6",
+      "mw": 781.8850000000002,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 4.287700000000003,
+      "fsp3": 0.30434782608695654,
+      "rot_bonds": 6,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -7.493,
+    "inter_kcal": -10.121,
+    "torsdof": 6,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 55,
+    "contacts_C": 94,
+    "hbonds_B": 2,
+    "hbonds_C": 3,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 18.34,
+      "bar100_mmff": 11.7,
+      "trap_mmff": 0.55,
+      "hct_asym1": -27.41,
+      "min_3d_psa": 123.7,
+      "hbd_q2b_max": 0.0831,
+      "imhb_tight_mem": 1.94,
+      "sasa_hbdH_mem": 2.6
+    }
+  },
+  {
+    "name": "NAP2-dPPR-dNAP1-BAZE-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "NAP1",
+      "BAZE",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CC(C2)C(=O)N2C(=O)CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CC(C2)C(=O)N2C(=O)CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "formula": "C46H43N5O6",
+      "mw": 761.8790000000001,
+      "heavy_atoms": 57,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 4.122100000000003,
+      "fsp3": 0.30434782608695654,
+      "rot_bonds": 5,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -7.414,
+    "inter_kcal": -9.581,
+    "torsdof": 5,
+    "dmmff_kcal": 1.86,
+    "contacts_B": 11,
+    "contacts_C": 56,
+    "hbonds_B": 0,
+    "hbonds_C": 1,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 25.18,
+      "bar100_mmff": 17.04,
+      "trap_mmff": 0.38,
+      "hct_asym1": -32.98,
+      "min_3d_psa": 132.0,
+      "hbd_q2b_max": 0.0833,
+      "imhb_tight_mem": 0.0,
+      "sasa_hbdH_mem": 0.2
+    }
+  },
+  {
+    "name": "NAP2-dTIQ-PPR-dIDC-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIQ",
+      "PPR",
+      "IDC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C48H44FN5O5",
+      "mw": 789.9079999999999,
+      "heavy_atoms": 59,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 5.288300000000006,
+      "fsp3": 0.3125,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -7.374,
+    "inter_kcal": -8.667,
+    "torsdof": 3,
+    "dmmff_kcal": 3.06,
+    "contacts_B": 107,
+    "contacts_C": 40,
+    "hbonds_B": 1,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 18.49,
+      "bar100_mmff": 12.04,
+      "trap_mmff": 0.64,
+      "hct_asym1": -27.14,
+      "min_3d_psa": 108.4,
+      "hbd_q2b_max": 0.0853,
+      "imhb_tight_mem": 0.69,
+      "sasa_hbdH_mem": 2.1
+    }
+  },
+  {
+    "name": "NAP2-dPPS-dNAP1-OXO-PRO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "PPS",
+      "NAP1",
+      "OXO",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@@H](c3ccccc3)C[C@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@@H](c3ccccc3)C[C@H]12",
+      "formula": "C47H45N5O6",
+      "mw": 775.9060000000002,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.20000000000002,
+      "clogp": 4.654700000000004,
+      "fsp3": 0.3191489361702128,
+      "rot_bonds": 5,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -7.304,
+    "inter_kcal": -9.438,
+    "torsdof": 5,
+    "dmmff_kcal": 2.28,
+    "contacts_B": 28,
+    "contacts_C": 32,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0,
+    "metadock_physics": {
+      "bar85_mmff": 23.43,
+      "bar100_mmff": 15.96,
+      "trap_mmff": 0.25,
+      "hct_asym1": -31.28,
+      "min_3d_psa": 127.2,
+      "hbd_q2b_max": 0.0836,
+      "imhb_tight_mem": 0.01,
+      "sasa_hbdH_mem": 1.2
+    }
+  },
+  {
+    "name": "NAP2-dTIC-dNAP1-IDC-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "NAP1",
+      "IDC",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@H]12",
+      "formula": "C50H43N5O6",
+      "mw": 809.923,
+      "heavy_atoms": 61,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 5.190400000000005,
+      "fsp3": 0.24,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -7.13,
+    "inter_kcal": -8.797,
+    "torsdof": 4,
+    "dmmff_kcal": 0.1,
+    "contacts_B": 103,
+    "contacts_C": 50,
+    "hbonds_B": 2,
+    "hbonds_C": 0,
+    "clashes": 2,
+    "metadock_physics": {
+      "bar85_mmff": 20.87,
+      "bar100_mmff": 13.68,
+      "trap_mmff": 0.34,
+      "hct_asym1": -29.56,
+      "min_3d_psa": 130.1,
+      "hbd_q2b_max": 0.0836,
+      "imhb_tight_mem": 0.64,
+      "sasa_hbdH_mem": 2.6
+    }
+  },
+  {
+    "name": "NAP2-NMBEN2-dNAP1-FPR-PRO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMBEN2",
+      "NAP1",
+      "FPR",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2ccccc21",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2ccccc21",
+      "formula": "C44H42FN5O5",
+      "mw": 739.8480000000003,
+      "heavy_atoms": 55,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 4.9680000000000035,
+      "fsp3": 0.29545454545454547,
+      "rot_bonds": 4,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -7.049,
+    "inter_kcal": -8.697,
+    "torsdof": 4,
+    "dmmff_kcal": 7.08,
+    "contacts_B": 20,
+    "contacts_C": 40,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1,
+    "metadock_physics": {
+      "bar85_mmff": 20.19,
+      "bar100_mmff": 12.9,
+      "trap_mmff": 0.27,
+      "hct_asym1": -28.08,
+      "min_3d_psa": 114.2,
+      "hbd_q2b_max": 0.0904,
+      "imhb_tight_mem": 1.0,
+      "sasa_hbdH_mem": 6.7
+    }
+  },
+  {
+    "name": "NAP2-dTIQ-dNAP1-IDC-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIQ",
+      "NAP1",
+      "IDC",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2C(=O)CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@H]12",
+      "formula": "C50H43N5O6",
+      "mw": 809.923,
+      "heavy_atoms": 61,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 5.362900000000005,
+      "fsp3": 0.24,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -7.038,
+    "inter_kcal": -8.684,
+    "torsdof": 4,
+    "dmmff_kcal": 3.85,
+    "contacts_B": 32,
+    "contacts_C": 31,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-dPPR-dNAP1-AZE-FPR",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "NAP1",
+      "AZE",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "formula": "C46H44FN5O5",
+      "mw": 765.8860000000001,
+      "heavy_atoms": 57,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.12999999999998,
+      "clogp": 4.6860000000000035,
+      "fsp3": 0.32608695652173914,
+      "rot_bonds": 5,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -6.894,
+    "inter_kcal": -8.909,
+    "torsdof": 5,
+    "dmmff_kcal": 0.85,
+    "contacts_B": 40,
+    "contacts_C": 18,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-PTANI-dNAP1-BPIP-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "PTANI",
+      "NAP1",
+      "BPIP",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1CN(c2ccccc2)C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)C[C@@H]2CCCCN2C(=O)[C@@H](Cc2cccc3ccccc23)N1",
+    "props": {
+      "smiles": "O=C1CN(c2ccccc2)C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)C[C@@H]2CCCCN2C(=O)[C@@H](Cc2cccc3ccccc23)N1",
+      "formula": "C46H45N5O6",
+      "mw": 763.895,
+      "heavy_atoms": 57,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.20000000000002,
+      "clogp": 5.083400000000005,
+      "fsp3": 0.30434782608695654,
+      "rot_bonds": 5,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -6.766,
+    "inter_kcal": -8.744,
+    "torsdof": 5,
+    "dmmff_kcal": 4.2,
+    "contacts_B": 46,
+    "contacts_C": 35,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-dTIQ-PPR-HUCP-FPR",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIQ",
+      "PPR",
+      "HUCP",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C46H43FN6O5",
+      "mw": 778.8849999999999,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 132.02,
+      "clogp": 4.655400000000004,
+      "fsp3": 0.30434782608695654,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -6.743,
+    "inter_kcal": -7.926,
+    "torsdof": 3,
+    "dmmff_kcal": 4.52,
+    "contacts_B": 25,
+    "contacts_C": 39,
+    "hbonds_B": 1,
+    "hbonds_C": 1,
+    "clashes": 1
+  },
+  {
+    "name": "NAP1-dTIC-PPR-HUCP-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP1",
+      "TIC",
+      "PPR",
+      "HUCP",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2CCCC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2CCCC[C@@H]12",
+      "formula": "C47H46N6O5",
+      "mw": 774.9219999999997,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 132.02,
+      "clogp": 4.925000000000004,
+      "fsp3": 0.3191489361702128,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -6.615,
+    "inter_kcal": -7.775,
+    "torsdof": 3,
+    "dmmff_kcal": 1.06,
+    "contacts_B": 27,
+    "contacts_C": 49,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-dTIC-dNAP1-IDC-AZE",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "NAP1",
+      "IDC",
+      "AZE"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@H]12",
+      "formula": "C49H43N5O5",
+      "mw": 781.9130000000001,
+      "heavy_atoms": 59,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.12999999999998,
+      "clogp": 5.273700000000005,
+      "fsp3": 0.24489795918367346,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -6.518,
+    "inter_kcal": -8.043,
+    "torsdof": 4,
+    "dmmff_kcal": 0.85,
+    "contacts_B": 79,
+    "contacts_C": 57,
+    "hbonds_B": 3,
+    "hbonds_C": 1,
+    "clashes": 2
+  },
+  {
+    "name": "NAP2-dTIC-PRO-dNAP1-IDC-AZE",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PRO",
+      "NAP1",
+      "IDC",
+      "AZE"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCC[C@@H]12",
+      "formula": "C54H50N6O6",
+      "mw": 879.0299999999999,
+      "heavy_atoms": 66,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 139.44,
+      "clogp": 5.264700000000005,
+      "fsp3": 0.2962962962962963,
+      "rot_bonds": 4,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -6.379,
+    "inter_kcal": -7.87,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 41,
+    "contacts_C": 24,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-NMBEN3-dTIQ-PPR-OXO",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "NMBEN3",
+      "TIQ",
+      "PPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2c3ccccc3CCN2C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2c3ccccc3CCN2C(=O)c2cccc1c2",
+      "formula": "C47H43N5O6",
+      "mw": 773.8900000000001,
+      "heavy_atoms": 58,
+      "hbd": 1,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 127.41,
+      "clogp": 5.185600000000004,
+      "fsp3": 0.2765957446808511,
+      "rot_bonds": 3,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -6.295,
+    "inter_kcal": -7.399,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 21,
+    "contacts_C": 32,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dTIQ-dNAP1-IDC-SAR",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIQ",
+      "NAP1",
+      "IDC",
+      "SAR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+    "props": {
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "formula": "C48H43N5O5",
+      "mw": 769.9020000000002,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 5.3037000000000045,
+      "fsp3": 0.22916666666666666,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -6.246,
+    "inter_kcal": -7.706,
+    "torsdof": 4,
+    "dmmff_kcal": 2.32,
+    "contacts_B": 77,
+    "contacts_C": 55,
+    "hbonds_B": 2,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dTIC-PPR-dPPR-OXO",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "PPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C(=O)CC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C(=O)CC[C@@H]12",
+      "formula": "C50H47N5O6",
+      "mw": 813.9549999999998,
+      "heavy_atoms": 61,
+      "hbd": 1,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 127.41,
+      "clogp": 5.121200000000005,
+      "fsp3": 0.32,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -6.018,
+    "inter_kcal": -7.426,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 71,
+    "contacts_C": 53,
+    "hbonds_B": 0,
+    "hbonds_C": 3,
+    "clashes": 3
+  },
+  {
+    "name": "NAP2-dPPR-IDC-PTANI-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "IDC",
+      "PTANI",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2c3ccccc3C[C@H]2C(=O)N(c2ccccc2)CC(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2c3ccccc3C[C@H]2C(=O)N(c2ccccc2)CC(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C46H42FN5O5",
+      "mw": 763.87,
+      "heavy_atoms": 57,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 5.195500000000005,
+      "fsp3": 0.2826086956521739,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -5.787,
+    "inter_kcal": -7.14,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 13,
+    "contacts_C": 31,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-dTIC-TIQ-dPPR-PRR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "PRR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2CC[C@@H]1C2",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2CC[C@@H]1C2",
+      "formula": "C49H47N5O5",
+      "mw": 785.9449999999999,
+      "heavy_atoms": 59,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 5.193400000000005,
+      "fsp3": 0.32653061224489793,
+      "rot_bonds": 3,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -5.572,
+    "inter_kcal": -6.549,
+    "torsdof": 3,
+    "dmmff_kcal": 3.94,
+    "contacts_B": 23,
+    "contacts_C": 33,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP1-dTIC-TIQ-dPPR-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP1",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C49H46FN5O5",
+      "mw": 803.935,
+      "heavy_atoms": 60,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 5.283900000000005,
+      "fsp3": 0.32653061224489793,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -5.366,
+    "inter_kcal": -6.307,
+    "torsdof": 3,
+    "dmmff_kcal": 5.27,
+    "contacts_B": 17,
+    "contacts_C": 43,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-NMBEN3-dNAP1-PIP-OXO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NMBEN3",
+      "NAP1",
+      "PIP",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2CCCCN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2CCCCN2C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)c2cccc1c2",
+      "formula": "C45H43N5O6",
+      "mw": 749.8680000000004,
+      "heavy_atoms": 56,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 136.2,
+      "clogp": 4.936700000000004,
+      "fsp3": 0.28888888888888886,
+      "rot_bonds": 4,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -5.327,
+    "inter_kcal": -6.572,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 100,
+    "contacts_C": 39,
+    "hbonds_B": 2,
+    "hbonds_C": 1,
+    "clashes": 2
+  },
+  {
+    "name": "NAP2-dTIC-TIQ-dPPR-BAZE",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "BAZE"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2CC1C2",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2CC1C2",
+      "formula": "C48H45N5O5",
+      "mw": 771.918,
+      "heavy_atoms": 58,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 4.803300000000005,
+      "fsp3": 0.3125,
+      "rot_bonds": 3,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -5.132,
+    "inter_kcal": -6.032,
+    "torsdof": 3,
+    "dmmff_kcal": 2.47,
+    "contacts_B": 86,
+    "contacts_C": 68,
+    "hbonds_B": 4,
+    "hbonds_C": 1,
+    "clashes": 3
+  },
+  {
+    "name": "NAP2-dTIC-TIQ-dPPS-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "TIQ",
+      "PPS",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C49H46FN5O5",
+      "mw": 803.9350000000001,
+      "heavy_atoms": 60,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 5.283900000000005,
+      "fsp3": 0.32653061224489793,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -5.103,
+    "inter_kcal": -5.998,
+    "torsdof": 3,
+    "dmmff_kcal": 5.5,
+    "contacts_B": 18,
+    "contacts_C": 37,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-PRO-dNAP1-TIC-PRO-FPR",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "NAP2",
+      "PRO",
+      "NAP1",
+      "TIC",
+      "PRO",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@H]2C(=O)N2CCC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2Cc3ccccc3C[C@H]2C(=O)N2CCC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCC[C@@H]12",
+      "formula": "C51H51FN6O6",
+      "mw": 863.0029999999999,
+      "heavy_atoms": 64,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 139.44,
+      "clogp": 4.635900000000004,
+      "fsp3": 0.37254901960784315,
+      "rot_bonds": 4,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -4.948,
+    "inter_kcal": -6.106,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 76,
+    "contacts_C": 59,
+    "hbonds_B": 1,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-dTIC-PPR-CLICKS-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "CLICKS",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@H]1C(=O)N2CCCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cn1nn2",
+    "props": {
+      "smiles": "C[C@H]1C(=O)N2CCCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cn1nn2",
+      "formula": "C46H48N8O5",
+      "mw": 792.9409999999998,
+      "heavy_atoms": 59,
+      "hbd": 2,
+      "hba": 7,
+      "n_plus_o": 13,
+      "tpsa": 149.83999999999997,
+      "clogp": 4.068900000000003,
+      "fsp3": 0.3695652173913043,
+      "rot_bonds": 3,
+      "max_ring_size": 19
+    },
+    "vina_kcal": -4.944,
+    "inter_kcal": -5.811,
+    "torsdof": 3,
+    "dmmff_kcal": 5.0,
+    "contacts_B": 18,
+    "contacts_C": 26,
+    "hbonds_B": 0,
+    "hbonds_C": 1,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dTIC-PPR-TZR-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "TZR",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCCN2C(=O)[C@@H]2CSC1=N2",
+    "props": {
+      "smiles": "C[C@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCCN2C(=O)[C@@H]2CSC1=N2",
+      "formula": "C46H48N6O5S",
+      "mw": 796.9939999999998,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 7,
+      "n_plus_o": 11,
+      "tpsa": 131.49,
+      "clogp": 4.618600000000003,
+      "fsp3": 0.391304347826087,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -4.935,
+    "inter_kcal": -5.8,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 22,
+    "contacts_C": 38,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-dTIQ-dNAP1-FPR-PRO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIQ",
+      "NAP1",
+      "FPR",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2C[C@H](F)C[C@H]2C(=O)N2CCC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2C[C@H](F)C[C@H]2C(=O)N2CCC[C@@H]12",
+      "formula": "C46H44FN5O5",
+      "mw": 765.8859999999999,
+      "heavy_atoms": 57,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13000000000001,
+      "clogp": 4.817400000000005,
+      "fsp3": 0.32608695652173914,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -4.821,
+    "inter_kcal": -5.948,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 98,
+    "contacts_C": 39,
+    "hbonds_B": 2,
+    "hbonds_C": 0,
+    "clashes": 2
+  },
+  {
+    "name": "NAP2-dTIQ-dNAP1-IDC-AZE",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "TIQ",
+      "NAP1",
+      "IDC",
+      "AZE"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCc3ccccc3[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC[C@@H]12",
+      "formula": "C49H43N5O5",
+      "mw": 781.9129999999999,
+      "heavy_atoms": 59,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13000000000001,
+      "clogp": 5.4462000000000055,
+      "fsp3": 0.24489795918367346,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -4.657,
+    "inter_kcal": -5.746,
+    "torsdof": 4,
+    "dmmff_kcal": 7.7,
+    "contacts_B": 27,
+    "contacts_C": 19,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "PPR-dTIC-TIQ-dPPR-OXO",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCC(=O)N2C(=O)[C@H]2C[C@@H](c3ccccc3)CN12",
+    "props": {
+      "smiles": "O=C1[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCC(=O)N2C(=O)[C@H]2C[C@@H](c3ccccc3)CN12",
+      "formula": "C47H45N5O6",
+      "mw": 775.9059999999998,
+      "heavy_atoms": 58,
+      "hbd": 0,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 118.61999999999999,
+      "clogp": 4.366500000000004,
+      "fsp3": 0.3617021276595745,
+      "rot_bonds": 2,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -4.537,
+    "inter_kcal": -5.067,
+    "torsdof": 2,
+    "dmmff_kcal": 1.98,
+    "contacts_B": 32,
+    "contacts_C": 61,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 3
+  },
+  {
+    "name": "NAP2-dTIC-PPR-HUCP-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "HUCP",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2CCCC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2CCCC[C@@H]12",
+      "formula": "C47H46N6O5",
+      "mw": 774.9219999999997,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 132.02,
+      "clogp": 4.925000000000004,
+      "fsp3": 0.3191489361702128,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -4.533,
+    "inter_kcal": -5.329,
+    "torsdof": 3,
+    "dmmff_kcal": 7.51,
+    "contacts_B": 16,
+    "contacts_C": 27,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "PPR-NMBEN3-dTIC-TIQ-FPR",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "NMBEN3",
+      "TIC",
+      "TIQ",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)c2cccc1c2",
+      "formula": "C44H42FN5O5",
+      "mw": 739.8480000000001,
+      "heavy_atoms": 55,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55000000000001,
+      "clogp": 4.679800000000004,
+      "fsp3": 0.3409090909090909,
+      "rot_bonds": 1,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -4.525,
+    "inter_kcal": -4.79,
+    "torsdof": 1,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 24,
+    "contacts_C": 57,
+    "hbonds_B": 0,
+    "hbonds_C": 2,
+    "clashes": 1
+  },
+  {
+    "name": "PPR-dTIC-TIQ-dPPR-PRR",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "PRR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCN1C2",
+    "props": {
+      "smiles": "O=C1[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCN1C2",
+      "formula": "C47H47N5O5",
+      "mw": 761.9229999999999,
+      "heavy_atoms": 57,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55,
+      "clogp": 4.6974000000000045,
+      "fsp3": 0.3829787234042553,
+      "rot_bonds": 2,
+      "max_ring_size": 16
+    },
+    "vina_kcal": -4.346,
+    "inter_kcal": -4.854,
+    "torsdof": 2,
+    "dmmff_kcal": 5.69,
+    "contacts_B": 30,
+    "contacts_C": 35,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dTIQ-PPR-OZL-FPR",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIQ",
+      "PPR",
+      "OZL",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2c3ccccc3CCN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2coc1n2",
+    "props": {
+      "smiles": "C[C@@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2c3ccccc3CCN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2coc1n2",
+      "formula": "C45H43FN6O6",
+      "mw": 782.873,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 7,
+      "n_plus_o": 12,
+      "tpsa": 145.15999999999997,
+      "clogp": 4.809400000000005,
+      "fsp3": 0.3333333333333333,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -4.283,
+    "inter_kcal": -5.034,
+    "torsdof": 3,
+    "dmmff_kcal": 4.93,
+    "contacts_B": 66,
+    "contacts_C": 100,
+    "hbonds_B": 3,
+    "hbonds_C": 3,
+    "clashes": 3
+  },
+  {
+    "name": "NAP2-dTIC-PPR-GAPC-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "GAPC",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CC(=O)N1C[C@@H]2C[C@H]1C(=O)N1CCCC[C@H]1C(=O)N[C@@H](Cc1ccc3ccccc3c1)C(=O)N1Cc3ccccc3C[C@@H]1C(=O)N1C[C@@H](c3ccccc3)C[C@H]1C(=O)N2",
+    "props": {
+      "smiles": "CC(=O)N1C[C@@H]2C[C@H]1C(=O)N1CCCC[C@H]1C(=O)N[C@@H](Cc1ccc3ccccc3c1)C(=O)N1Cc3ccccc3C[C@@H]1C(=O)N1C[C@@H](c3ccccc3)C[C@H]1C(=O)N2",
+      "formula": "C47H50N6O6",
+      "mw": 794.953,
+      "heavy_atoms": 59,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 139.44,
+      "clogp": 3.705600000000003,
+      "fsp3": 0.40425531914893614,
+      "rot_bonds": 3,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -4.194,
+    "inter_kcal": -5.175,
+    "torsdof": 4,
+    "dmmff_kcal": 0.7,
+    "contacts_B": 85,
+    "contacts_C": 27,
+    "hbonds_B": 1,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dTIC-PPR-OZR-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "OZR",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCCN2C(=O)[C@@H]2COC1=N2",
+    "props": {
+      "smiles": "C[C@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCCN2C(=O)[C@@H]2COC1=N2",
+      "formula": "C46H48N6O6",
+      "mw": 780.9259999999998,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 7,
+      "n_plus_o": 12,
+      "tpsa": 140.71999999999997,
+      "clogp": 3.902000000000002,
+      "fsp3": 0.391304347826087,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -4.136,
+    "inter_kcal": -4.861,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 51,
+    "contacts_C": 62,
+    "hbonds_B": 0,
+    "hbonds_C": 2,
+    "clashes": 2
+  },
+  {
+    "name": "NAP2-dPPR-TIC-dNMPHE-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "TIC",
+      "NMPHE",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H]1Cc1ccccc1",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H]1Cc1ccccc1",
+      "formula": "C49H48FN5O5",
+      "mw": 805.951,
+      "heavy_atoms": 60,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.34,
+      "clogp": 5.227600000000004,
+      "fsp3": 0.32653061224489793,
+      "rot_bonds": 5,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -4.099,
+    "inter_kcal": -5.297,
+    "torsdof": 5,
+    "dmmff_kcal": 7.17,
+    "contacts_B": 105,
+    "contacts_C": 43,
+    "hbonds_B": 1,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-NMBEN3-dPPR-TIC-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "NMBEN3",
+      "PPR",
+      "TIC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+      "formula": "C47H44FN5O5",
+      "mw": 777.897,
+      "heavy_atoms": 58,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.34,
+      "clogp": 5.434500000000005,
+      "fsp3": 0.2978723404255319,
+      "rot_bonds": 3,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -3.972,
+    "inter_kcal": -4.668,
+    "torsdof": 3,
+    "dmmff_kcal": 7.08,
+    "contacts_B": 22,
+    "contacts_C": 24,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dTIC-TIQ-dPPR-PRO",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2CCC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2CCC[C@@H]12",
+      "formula": "C49H47N5O5",
+      "mw": 785.9449999999999,
+      "heavy_atoms": 59,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 5.335900000000006,
+      "fsp3": 0.32653061224489793,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -3.886,
+    "inter_kcal": -4.567,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 51,
+    "contacts_C": 61,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 2
+  },
+  {
+    "name": "PPR-dTIC-TIQ-dPPR-FPR",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN12",
+    "props": {
+      "smiles": "O=C1[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN12",
+      "formula": "C47H46FN5O5",
+      "mw": 779.9129999999999,
+      "heavy_atoms": 58,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55,
+      "clogp": 4.787900000000005,
+      "fsp3": 0.3829787234042553,
+      "rot_bonds": 2,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -3.548,
+    "inter_kcal": -3.963,
+    "torsdof": 2,
+    "dmmff_kcal": 1.99,
+    "contacts_B": 18,
+    "contacts_C": 52,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dPPR-FPR-dTIC-IDC-SAR",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "FPR",
+      "TIC",
+      "IDC",
+      "SAR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2c3ccccc3C[C@H]2C1=O",
+    "props": {
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "formula": "C51H49FN6O6",
+      "mw": 860.9869999999999,
+      "heavy_atoms": 64,
+      "hbd": 1,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 130.65,
+      "clogp": 4.574200000000004,
+      "fsp3": 0.3333333333333333,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -3.483,
+    "inter_kcal": -4.093,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 43,
+    "contacts_C": 39,
+    "hbonds_B": 0,
+    "hbonds_C": 1,
+    "clashes": 2
+  },
+  {
+    "name": "NAP2-dTIC-PPR-dIDC-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "IDC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C48H44FN5O5",
+      "mw": 789.9079999999999,
+      "heavy_atoms": 59,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 5.1158000000000055,
+      "fsp3": 0.3125,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -3.255,
+    "inter_kcal": -3.826,
+    "torsdof": 3,
+    "dmmff_kcal": 7.0,
+    "contacts_B": 48,
+    "contacts_C": 34,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP1-dTIC-PPR-TZL-FPR",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP1",
+      "TIC",
+      "PPR",
+      "TZL",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2cccc3ccccc23)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2csc1n2",
+    "props": {
+      "smiles": "C[C@@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2cccc3ccccc23)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2csc1n2",
+      "formula": "C45H43FN6O5S",
+      "mw": 798.941,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 7,
+      "n_plus_o": 11,
+      "tpsa": 132.01999999999998,
+      "clogp": 5.105400000000005,
+      "fsp3": 0.3333333333333333,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -3.199,
+    "inter_kcal": -3.761,
+    "torsdof": 3,
+    "dmmff_kcal": 3.1,
+    "contacts_B": 14,
+    "contacts_C": 30,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 0
+  },
+  {
+    "name": "NAP2-dNAP1-NMBEN3-FPR-PRO",
+    "family": "A_HBD2_DualNap",
+    "seq": [
+      "NAP2",
+      "NAP1",
+      "NMBEN3",
+      "FPR",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2cccc1c2",
+      "formula": "C44H42FN5O5",
+      "mw": 739.8480000000001,
+      "heavy_atoms": 55,
+      "hbd": 2,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 119.13,
+      "clogp": 4.9680000000000035,
+      "fsp3": 0.29545454545454547,
+      "rot_bonds": 4,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -3.056,
+    "inter_kcal": -3.771,
+    "torsdof": 4,
+    "dmmff_kcal": 1.15,
+    "contacts_B": 35,
+    "contacts_C": 78,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 3
+  },
+  {
+    "name": "NAP2-dTIC-PPR-AGLR-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "AGLR",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@@H]1C(=O)N2CCCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N[C@H]2CCN1C2=O",
+    "props": {
+      "smiles": "C[C@@H]1C(=O)N2CCCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N[C@H]2CCN1C2=O",
+      "formula": "C47H50N6O6",
+      "mw": 794.9529999999999,
+      "heavy_atoms": 59,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 139.44,
+      "clogp": 3.705600000000003,
+      "fsp3": 0.40425531914893614,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -2.604,
+    "inter_kcal": -3.061,
+    "torsdof": 3,
+    "dmmff_kcal": 6.94,
+    "contacts_B": 38,
+    "contacts_C": 47,
+    "hbonds_B": 0,
+    "hbonds_C": 2,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dTIC-TIQ-dPPR-OXO",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C(=O)CC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C(=O)CC[C@@H]12",
+      "formula": "C49H45N5O6",
+      "mw": 799.928,
+      "heavy_atoms": 60,
+      "hbd": 1,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 127.41,
+      "clogp": 4.862500000000005,
+      "fsp3": 0.30612244897959184,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": -2.243,
+    "inter_kcal": -2.637,
+    "torsdof": 3,
+    "dmmff_kcal": 2.62,
+    "contacts_B": 18,
+    "contacts_C": 39,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "PPR-dTIC-FPR-dTIQ-IDC-PIP",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "PPR",
+      "TIC",
+      "FPR",
+      "TIQ",
+      "IDC",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCCCN2C(=O)[C@@H]2Cc3ccccc3N2C(=O)[C@H]2c3ccccc3CCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H]2Cc3ccccc3CN12",
+    "props": {
+      "smiles": "O=C1[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCCCN2C(=O)[C@@H]2Cc3ccccc3N2C(=O)[C@H]2c3ccccc3CCN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H]2Cc3ccccc3CN12",
+      "formula": "C51H51FN6O6",
+      "mw": 863.0029999999997,
+      "heavy_atoms": 64,
+      "hbd": 0,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 121.86,
+      "clogp": 4.742200000000005,
+      "fsp3": 0.4117647058823529,
+      "rot_bonds": 1,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -2.039,
+    "inter_kcal": -2.158,
+    "torsdof": 1,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 32,
+    "contacts_C": 48,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 2
+  },
+  {
+    "name": "PPR-NMBEN3-dPPR-TIC-PRO",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "NMBEN3",
+      "PPR",
+      "TIC",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCCN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCCN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+      "formula": "C45H45N5O5",
+      "mw": 735.8850000000002,
+      "heavy_atoms": 55,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55000000000001,
+      "clogp": 4.990500000000004,
+      "fsp3": 0.35555555555555557,
+      "rot_bonds": 2,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -2.023,
+    "inter_kcal": -2.26,
+    "torsdof": 2,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 28,
+    "contacts_C": 20,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-NMBEN3-dNMPHE-TIC-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "NMBEN3",
+      "NMPHE",
+      "TIC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@@H](Cc2ccccc2)N(C)C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@@H](Cc2ccccc2)N(C)C(=O)c2cccc1c2",
+      "formula": "C46H44FN5O5",
+      "mw": 765.8860000000001,
+      "heavy_atoms": 57,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.34,
+      "clogp": 5.119500000000004,
+      "fsp3": 0.2826086956521739,
+      "rot_bonds": 4,
+      "max_ring_size": 17
+    },
+    "vina_kcal": -1.93,
+    "inter_kcal": -2.382,
+    "torsdof": 4,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 27,
+    "contacts_C": 39,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-FPR-dNAP1-PPR-AZE-PRO",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "NAP2",
+      "FPR",
+      "NAP1",
+      "PPR",
+      "AZE",
+      "PRO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C51H51FN6O6",
+      "mw": 863.0029999999999,
+      "heavy_atoms": 64,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 139.44,
+      "clogp": 4.677000000000003,
+      "fsp3": 0.37254901960784315,
+      "rot_bonds": 5,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -1.58,
+    "inter_kcal": -2.042,
+    "torsdof": 5,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 39,
+    "contacts_C": 42,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 2
+  },
+  {
+    "name": "NAP2-dTIC-PPR-OZL-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "OZL",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCCN2C(=O)c2coc1n2",
+    "props": {
+      "smiles": "C[C@@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCCCN2C(=O)c2coc1n2",
+      "formula": "C46H46N6O6",
+      "mw": 778.9099999999999,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 7,
+      "n_plus_o": 12,
+      "tpsa": 145.15999999999997,
+      "clogp": 5.079000000000004,
+      "fsp3": 0.34782608695652173,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -1.289,
+    "inter_kcal": -1.516,
+    "torsdof": 3,
+    "dmmff_kcal": 0.94,
+    "contacts_B": 30,
+    "contacts_C": 26,
+    "hbonds_B": 0,
+    "hbonds_C": 2,
+    "clashes": 2
+  },
+  {
+    "name": "PPR-dTIC-PRO-dPPR-IDC-FPR",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "PPR",
+      "TIC",
+      "PRO",
+      "PPR",
+      "IDC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1[C@@H]2CCCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3N2C(=O)[C@H]2C[C@@H](c3ccccc3)CN12",
+    "props": {
+      "smiles": "O=C1[C@@H]2CCCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3N2C(=O)[C@H]2C[C@@H](c3ccccc3)CN12",
+      "formula": "C51H51FN6O6",
+      "mw": 863.0029999999998,
+      "heavy_atoms": 64,
+      "hbd": 0,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 121.86,
+      "clogp": 4.610800000000004,
+      "fsp3": 0.4117647058823529,
+      "rot_bonds": 2,
+      "max_ring_size": 18
+    },
+    "vina_kcal": -0.135,
+    "inter_kcal": -0.151,
+    "torsdof": 2,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 38,
+    "contacts_C": 42,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 3
+  },
+  {
+    "name": "NAP2-dPPR-TIQ-dNMPHG-OXO",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "PPR",
+      "TIQ",
+      "NMPHG",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H]2c3ccccc3CCN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@H]1c1ccccc1",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H]2c3ccccc3CCN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2CCC(=O)N2C(=O)[C@H]1c1ccccc1",
+      "formula": "C48H45N5O6",
+      "mw": 787.917,
+      "heavy_atoms": 59,
+      "hbd": 1,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 127.41,
+      "clogp": 5.108700000000004,
+      "fsp3": 0.2916666666666667,
+      "rot_bonds": 4,
+      "max_ring_size": 15
+    },
+    "vina_kcal": 0.412,
+    "inter_kcal": 0.508,
+    "torsdof": 4,
+    "dmmff_kcal": 0.64,
+    "contacts_B": 67,
+    "contacts_C": 38,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 3
+  },
+  {
+    "name": "NAP2-dTIC-PPR-TZL-FPR",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PPR",
+      "TZL",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2csc1n2",
+    "props": {
+      "smiles": "C[C@@H]1NC(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)c2csc1n2",
+      "formula": "C45H43FN6O5S",
+      "mw": 798.941,
+      "heavy_atoms": 58,
+      "hbd": 2,
+      "hba": 7,
+      "n_plus_o": 11,
+      "tpsa": 132.01999999999998,
+      "clogp": 5.105400000000005,
+      "fsp3": 0.3333333333333333,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": 0.606,
+    "inter_kcal": 0.712,
+    "torsdof": 3,
+    "dmmff_kcal": 4.03,
+    "contacts_B": 62,
+    "contacts_C": 48,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 1
+  },
+  {
+    "name": "NAP2-dIDC-PPR-HUCP-PIP",
+    "family": "D_HBD2_Het18Ring",
+    "seq": [
+      "NAP2",
+      "IDC",
+      "PPR",
+      "HUCP",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2CCCC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2c3ccccc3C[C@@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)NCc2cccc(n2)C(=O)N2CCCC[C@@H]12",
+      "formula": "C46H44N6O5",
+      "mw": 760.8949999999998,
+      "heavy_atoms": 57,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 132.02,
+      "clogp": 4.929400000000005,
+      "fsp3": 0.30434782608695654,
+      "rot_bonds": 3,
+      "max_ring_size": 18
+    },
+    "vina_kcal": 0.809,
+    "inter_kcal": 0.951,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 108,
+    "contacts_C": 77,
+    "hbonds_B": 3,
+    "hbonds_C": 5,
+    "clashes": 4
+  },
+  {
+    "name": "NAP2-dTIC-TIQ-dPPR-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCc3ccccc3[C@H]2C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N2C[C@H](F)C[C@@H]12",
+      "formula": "C49H46FN5O5",
+      "mw": 803.9350000000001,
+      "heavy_atoms": 60,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.33999999999999,
+      "clogp": 5.283900000000005,
+      "fsp3": 0.32653061224489793,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": 0.847,
+    "inter_kcal": 0.996,
+    "torsdof": 3,
+    "dmmff_kcal": 5.5,
+    "contacts_B": 56,
+    "contacts_C": 78,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 4
+  },
+  {
+    "name": "NAP2-dTIC-FPR-dNAP1-IDC-SAR",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "FPR",
+      "NAP1",
+      "IDC",
+      "SAR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+    "props": {
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "formula": "C53H49FN6O6",
+      "mw": 885.009,
+      "heavy_atoms": 66,
+      "hbd": 2,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 139.44,
+      "clogp": 5.070200000000004,
+      "fsp3": 0.2830188679245283,
+      "rot_bonds": 4,
+      "max_ring_size": 18
+    },
+    "vina_kcal": 2.006,
+    "inter_kcal": 2.475,
+    "torsdof": 4,
+    "dmmff_kcal": 3.09,
+    "contacts_B": 70,
+    "contacts_C": 129,
+    "hbonds_B": 2,
+    "hbonds_C": 0,
+    "clashes": 2
+  },
+  {
+    "name": "NAP1-NMBEN3-dPPR-TIC-FPR",
+    "family": "B_HBD1_MonoNap",
+    "seq": [
+      "NAP1",
+      "NMBEN3",
+      "PPR",
+      "TIC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H](Cc2cccc3ccccc23)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@H](Cc2cccc3ccccc23)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+      "formula": "C47H44FN5O5",
+      "mw": 777.897,
+      "heavy_atoms": 58,
+      "hbd": 1,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 110.34,
+      "clogp": 5.434500000000005,
+      "fsp3": 0.2978723404255319,
+      "rot_bonds": 3,
+      "max_ring_size": 17
+    },
+    "vina_kcal": 2.271,
+    "inter_kcal": 2.669,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 18,
+    "contacts_C": 35,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 2
+  },
+  {
+    "name": "PPR-dTIC-PTAMBA-dIDC-FPR",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "TIC",
+      "PTAMBA",
+      "IDC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "C[C@@H](c1ccccc1)N1CC(=O)N2c3ccccc3C[C@@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2Cc3ccccc3C[C@@H]2C1=O",
+    "props": {
+      "smiles": "C[C@@H](c1ccccc1)N1CC(=O)N2c3ccccc3C[C@@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N2C[C@@H](c3ccccc3)C[C@H]2C(=O)N2Cc3ccccc3C[C@@H]2C1=O",
+      "formula": "C45H44FN5O5",
+      "mw": 753.875,
+      "heavy_atoms": 56,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55000000000001,
+      "clogp": 4.824900000000005,
+      "fsp3": 0.35555555555555557,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": 3.355,
+    "inter_kcal": 3.944,
+    "torsdof": 3,
+    "dmmff_kcal": 4.85,
+    "contacts_B": 51,
+    "contacts_C": 71,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 5
+  },
+  {
+    "name": "PPS-NMBEN3-dPPR-TIC-FPR",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPS",
+      "NMBEN3",
+      "PPR",
+      "TIC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3CN2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+      "formula": "C45H44FN5O5",
+      "mw": 753.8750000000001,
+      "heavy_atoms": 56,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55000000000001,
+      "clogp": 4.938500000000004,
+      "fsp3": 0.35555555555555557,
+      "rot_bonds": 2,
+      "max_ring_size": 17
+    },
+    "vina_kcal": 3.485,
+    "inter_kcal": 3.893,
+    "torsdof": 2,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 93,
+    "contacts_C": 35,
+    "hbonds_B": 2,
+    "hbonds_C": 0,
+    "clashes": 8
+  },
+  {
+    "name": "PPR-NMBEN2-dTIQ-PPR-OXO",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "NMBEN2",
+      "TIQ",
+      "PPR",
+      "OXO"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2c3ccccc3CCN2C(=O)c2ccccc21",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCC(=O)N2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2c3ccccc3CCN2C(=O)c2ccccc21",
+      "formula": "C45H43N5O6",
+      "mw": 749.868,
+      "heavy_atoms": 56,
+      "hbd": 0,
+      "hba": 6,
+      "n_plus_o": 11,
+      "tpsa": 118.62,
+      "clogp": 4.689600000000003,
+      "fsp3": 0.3333333333333333,
+      "rot_bonds": 2,
+      "max_ring_size": 16
+    },
+    "vina_kcal": 5.287,
+    "inter_kcal": 5.905,
+    "torsdof": 2,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 85,
+    "contacts_C": 63,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 4
+  },
+  {
+    "name": "PPR-dTIQ-NMPHE-dIDC-FPR",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "TIQ",
+      "NMPHE",
+      "IDC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@H]2c3ccccc3CCN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H]2Cc3ccccc3N2C(=O)[C@@H]1Cc1ccccc1",
+    "props": {
+      "smiles": "CN1C(=O)[C@H]2c3ccccc3CCN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H]2Cc3ccccc3N2C(=O)[C@@H]1Cc1ccccc1",
+      "formula": "C45H44FN5O5",
+      "mw": 753.875,
+      "heavy_atoms": 56,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55000000000001,
+      "clogp": 4.477300000000003,
+      "fsp3": 0.35555555555555557,
+      "rot_bonds": 3,
+      "max_ring_size": 15
+    },
+    "vina_kcal": 5.493,
+    "inter_kcal": 6.456,
+    "torsdof": 3,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 30,
+    "contacts_C": 63,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 4
+  },
+  {
+    "name": "PPR-NMBEN3-dPPR-IDC-FPR",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "NMBEN3",
+      "PPR",
+      "IDC",
+      "FPR"
+    ],
+    "invert_mask": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "CN1C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3N2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+    "props": {
+      "smiles": "CN1C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2Cc3ccccc3N2C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)c2cccc1c2",
+      "formula": "C44H42FN5O5",
+      "mw": 739.8480000000001,
+      "heavy_atoms": 55,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55000000000001,
+      "clogp": 4.942900000000004,
+      "fsp3": 0.3409090909090909,
+      "rot_bonds": 2,
+      "max_ring_size": 17
+    },
+    "vina_kcal": 7.664,
+    "inter_kcal": 8.56,
+    "torsdof": 2,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 58,
+    "contacts_C": 55,
+    "hbonds_B": 0,
+    "hbonds_C": 0,
+    "clashes": 4
+  },
+  {
+    "name": "NAP2-dTIC-PIP-dTIQ-IDC-AZE",
+    "family": "E_6mer_18Ring",
+    "seq": [
+      "NAP2",
+      "TIC",
+      "PIP",
+      "TIQ",
+      "IDC",
+      "AZE"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCCC[C@H]2C(=O)N2CCc3ccccc3[C@@H]2C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC[C@@H]12",
+    "props": {
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N2CCCC[C@H]2C(=O)N2CCc3ccccc3[C@@H]2C(=O)N2c3ccccc3C[C@H]2C(=O)N2CC[C@@H]12",
+      "formula": "C52H50N6O6",
+      "mw": 855.0079999999999,
+      "heavy_atoms": 64,
+      "hbd": 1,
+      "hba": 6,
+      "n_plus_o": 12,
+      "tpsa": 130.65,
+      "clogp": 4.900100000000005,
+      "fsp3": 0.34615384615384615,
+      "rot_bonds": 2,
+      "max_ring_size": 18
+    },
+    "vina_kcal": 8.897,
+    "inter_kcal": 9.937,
+    "torsdof": 2,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 105,
+    "contacts_C": 111,
+    "hbonds_B": 4,
+    "hbonds_C": 0,
+    "clashes": 3
+  },
+  {
+    "name": "PPR-dTIC-TIQ-dPPR-INIP",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "TIC",
+      "TIQ",
+      "PPR",
+      "INIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)C2CCN1CC2",
+    "props": {
+      "smiles": "O=C1[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@@H]2c3ccccc3CCN2C(=O)[C@H]2Cc3ccccc3CN2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)C2CCN1CC2",
+      "formula": "C48H49N5O5",
+      "mw": 775.9499999999998,
+      "heavy_atoms": 58,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55,
+      "clogp": 5.087500000000005,
+      "fsp3": 0.3958333333333333,
+      "rot_bonds": 2,
+      "max_ring_size": 17
+    },
+    "vina_kcal": 9.103,
+    "inter_kcal": 10.168,
+    "torsdof": 2,
+    "dmmff_kcal": 0.29,
+    "contacts_B": 66,
+    "contacts_C": 104,
+    "hbonds_B": 4,
+    "hbonds_C": 1,
+    "clashes": 9
+  },
+  {
+    "name": "PPR-dTIC-PPR-dIDC-PIP",
+    "family": "C_HBD0_ZeroHBD",
+    "seq": [
+      "PPR",
+      "TIC",
+      "PPR",
+      "IDC",
+      "PIP"
+    ],
+    "invert_mask": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "nme_mask": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "smiles": "O=C1[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCCCN2C(=O)[C@H]2Cc3ccccc3N2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN12",
+    "props": {
+      "smiles": "O=C1[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@@H]2CCCCN2C(=O)[C@H]2Cc3ccccc3N2C(=O)[C@@H]2C[C@H](c3ccccc3)CN2C(=O)[C@H]2Cc3ccccc3CN12",
+      "formula": "C47H47N5O5",
+      "mw": 761.923,
+      "heavy_atoms": 57,
+      "hbd": 0,
+      "hba": 5,
+      "n_plus_o": 10,
+      "tpsa": 101.55,
+      "clogp": 5.061900000000005,
+      "fsp3": 0.3829787234042553,
+      "rot_bonds": 2,
+      "max_ring_size": 15
+    },
+    "vina_kcal": 22.751,
+    "inter_kcal": 25.411,
+    "torsdof": 2,
+    "dmmff_kcal": 0.0,
+    "contacts_B": 97,
+    "contacts_C": 69,
+    "hbonds_B": 1,
+    "hbonds_C": 0,
+    "clashes": 14
+  }
+]

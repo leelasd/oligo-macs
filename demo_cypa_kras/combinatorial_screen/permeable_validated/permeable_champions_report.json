@@ -1,0 +1,1021 @@
+{
+  "target_receptor_pdb": "demo_cypa_kras/receptor/CypA_KRAS_G12V_8TBM_ph7.4.pdb",
+  "target_receptor_pdbqt": "demo_cypa_kras/receptor/CypA_KRAS_G12V_8TBM_ph7.4.pdbqt",
+  "docking_box_center": [
+    2.856,
+    -13.017,
+    -32.059
+  ],
+  "docking_box_size_A": [
+    20.0,
+    26.0,
+    18.0
+  ],
+  "elapsed_s": 417.0,
+  "validated_champions": [
+    {
+      "rank": 1,
+      "name": "NAP2-dPPR-dNAP1-OXO-PRO",
+      "origin": "R1_Champion_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "PRO"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "properties": {
+        "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C47H45N5O6",
+        "mw": 775.9060000000002,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 136.20000000000002,
+        "clogp": 4.654700000000004,
+        "fsp3": 0.3191489361702128,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      },
+      "torsdof": 5,
+      "dmmff_kcal": 0.0,
+      "vina_blind_exh8_kcal": -14.647,
+      "vina_blind_inter_kcal": -14.647,
+      "post_openmm_vina_inplace_kcal": -15.283,
+      "post_openmm_vina_opt_kcal": -15.725,
+      "post_openmm_vina_opt_inter_kcal": -20.321,
+      "ligand_efficiency_blind": 0.2525,
+      "ligand_efficiency_opt": 0.2711,
+      "openmm_refinement": {
+        "resumed": true
+      },
+      "aqueous_strain_kcal": 25.74,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 25.74,
+        "bond_kcal": 1.07,
+        "angle_kcal": 5.39,
+        "torsion_kcal": 14.61,
+        "nonbonded_kcal": 4.67
+      },
+      "contacts_le_4p0A": {
+        "B": 53,
+        "C": 58
+      },
+      "hbonds_le_3p5A": {
+        "B": 3,
+        "C": 3
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 775.91,
+        "hbd": 2,
+        "hba": 6,
+        "clogp": 4.65,
+        "tpsa": 136.2,
+        "n_plus_o": 11,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 24.08,
+        "bar100_kcal": 16.52,
+        "trap_kcal": 0.28,
+        "hct_asym1_kcal": -32.33,
+        "min_3d_psa_A2": 130.0,
+        "hbd_q2b_max": 0.0852,
+        "imhb_tight_mem": 0.08,
+        "sasa_hbdH_mem_A2": 0.0,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 10.33,
+        "pgp_efflux_risk_calibrated": "HIGH",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/01_NAP2-dPPR-dNAP1-OXO-PRO_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/01_NAP2-dPPR-dNAP1-OXO-PRO_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/01_NAP2-dPPR-dNAP1-OXO-PRO_complex.pdb"
+    },
+    {
+      "rank": 2,
+      "name": "NAP2-dPPR-NAP1-OXO-PRO",
+      "origin": "StereoCliff_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "PRO"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "properties": {
+        "smiles": "O=C1N[C@@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C47H45N5O6",
+        "mw": 775.9060000000002,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 136.20000000000002,
+        "clogp": 4.654700000000004,
+        "fsp3": 0.3191489361702128,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      },
+      "torsdof": 5,
+      "dmmff_kcal": 0.0,
+      "vina_blind_exh8_kcal": -12.194,
+      "vina_blind_inter_kcal": -12.194,
+      "post_openmm_vina_inplace_kcal": -13.897,
+      "post_openmm_vina_opt_kcal": -14.642,
+      "post_openmm_vina_opt_inter_kcal": -18.922,
+      "ligand_efficiency_blind": 0.2102,
+      "ligand_efficiency_opt": 0.2524,
+      "openmm_refinement": {
+        "resumed": true
+      },
+      "aqueous_strain_kcal": 29.03,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 29.03,
+        "bond_kcal": 1.9,
+        "angle_kcal": 4.16,
+        "torsion_kcal": 11.78,
+        "nonbonded_kcal": 11.19
+      },
+      "contacts_le_4p0A": {
+        "B": 72,
+        "C": 71
+      },
+      "hbonds_le_3p5A": {
+        "B": 3,
+        "C": 2
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 775.91,
+        "hbd": 2,
+        "hba": 6,
+        "clogp": 4.65,
+        "tpsa": 136.2,
+        "n_plus_o": 11,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 19.66,
+        "bar100_kcal": 12.8,
+        "trap_kcal": 0.46,
+        "hct_asym1_kcal": -28.3,
+        "min_3d_psa_A2": 123.7,
+        "hbd_q2b_max": 0.0829,
+        "imhb_tight_mem": 1.64,
+        "sasa_hbdH_mem_A2": 0.5,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 8.44,
+        "pgp_efflux_risk_calibrated": "MODERATE",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/02_NAP2-dPPR-NAP1-OXO-PRO_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/02_NAP2-dPPR-NAP1-OXO-PRO_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/02_NAP2-dPPR-NAP1-OXO-PRO_complex.pdb"
+    },
+    {
+      "rank": 3,
+      "name": "NAP2-dPPR-dNAP1-OXO-FPR",
+      "origin": "FPR_Expanded_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "FPR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "properties": {
+        "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C47H44FN5O6",
+        "mw": 793.8960000000002,
+        "heavy_atoms": 59,
+        "hbd": 2,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 136.20000000000002,
+        "clogp": 4.602700000000003,
+        "fsp3": 0.3191489361702128,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      },
+      "torsdof": 5,
+      "dmmff_kcal": 0.0,
+      "vina_blind_exh8_kcal": -11.249,
+      "vina_blind_inter_kcal": -11.249,
+      "post_openmm_vina_inplace_kcal": -13.098,
+      "post_openmm_vina_opt_kcal": -14.16,
+      "post_openmm_vina_opt_inter_kcal": -18.299,
+      "ligand_efficiency_blind": 0.1907,
+      "ligand_efficiency_opt": 0.24,
+      "openmm_refinement": {
+        "resumed": true
+      },
+      "aqueous_strain_kcal": 16.64,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 16.64,
+        "bond_kcal": 1.43,
+        "angle_kcal": 4.14,
+        "torsion_kcal": 8.07,
+        "nonbonded_kcal": 3.01
+      },
+      "contacts_le_4p0A": {
+        "B": 62,
+        "C": 58
+      },
+      "hbonds_le_3p5A": {
+        "B": 3,
+        "C": 3
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 793.9,
+        "hbd": 2,
+        "hba": 6,
+        "clogp": 4.6,
+        "tpsa": 136.2,
+        "n_plus_o": 11,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 23.31,
+        "bar100_kcal": 16.2,
+        "trap_kcal": 0.33,
+        "hct_asym1_kcal": -32.08,
+        "min_3d_psa_A2": 126.5,
+        "hbd_q2b_max": 0.0841,
+        "imhb_tight_mem": 0.36,
+        "sasa_hbdH_mem_A2": 3.5,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 10.01,
+        "pgp_efflux_risk_calibrated": "HIGH",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/04_NAP2-dPPR-dNAP1-OXO-FPR_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/04_NAP2-dPPR-dNAP1-OXO-FPR_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/04_NAP2-dPPR-dNAP1-OXO-FPR_complex.pdb"
+    },
+    {
+      "rank": 4,
+      "name": "dNAP2-dTIC-dNAP1-IDC-SAR",
+      "origin": "Bicyclic_Stereo_HBD2",
+      "seq": [
+        "NAP2",
+        "TIC",
+        "NAP1",
+        "IDC",
+        "SAR"
+      ],
+      "invert_mask": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "CN1CC(=O)N[C@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "properties": {
+        "smiles": "CN1CC(=O)N[C@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+        "formula": "C48H43N5O5",
+        "mw": 769.9020000000002,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 119.13,
+        "clogp": 5.131200000000004,
+        "fsp3": 0.22916666666666666,
+        "rot_bonds": 4,
+        "max_ring_size": 15
+      },
+      "torsdof": 4,
+      "dmmff_kcal": 1.22,
+      "vina_blind_exh8_kcal": -11.961,
+      "vina_blind_inter_kcal": -14.759,
+      "post_openmm_vina_inplace_kcal": -13.879,
+      "post_openmm_vina_opt_kcal": -13.907,
+      "post_openmm_vina_opt_inter_kcal": -17.159,
+      "ligand_efficiency_blind": 0.2062,
+      "ligand_efficiency_opt": 0.2398,
+      "openmm_refinement": {
+        "ligand_rmsd_A": 0.564,
+        "complex_energy_init_kcal": 106836.1,
+        "complex_energy_final_kcal": 23505.4,
+        "openmm_vacuum_strain_kcal": 30.0,
+        "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt"
+      },
+      "aqueous_strain_kcal": 30.12,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 30.12,
+        "bond_kcal": 1.01,
+        "angle_kcal": 4.35,
+        "torsion_kcal": 21.64,
+        "nonbonded_kcal": 3.12
+      },
+      "contacts_le_4p0A": {
+        "B": 39,
+        "C": 54
+      },
+      "hbonds_le_3p5A": {
+        "B": 1,
+        "C": 0
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 769.9,
+        "hbd": 2,
+        "hba": 5,
+        "clogp": 5.13,
+        "tpsa": 119.1,
+        "n_plus_o": 10,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 18.33,
+        "bar100_kcal": 11.72,
+        "trap_kcal": 0.49,
+        "hct_asym1_kcal": -26.06,
+        "min_3d_psa_A2": 108.0,
+        "hbd_q2b_max": 0.0824,
+        "imhb_tight_mem": 1.42,
+        "sasa_hbdH_mem_A2": 3.0,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 7.87,
+        "pgp_efflux_risk_calibrated": "MODERATE",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/08_dNAP2-dTIC-dNAP1-IDC-SAR_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/08_dNAP2-dTIC-dNAP1-IDC-SAR_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/08_dNAP2-dTIC-dNAP1-IDC-SAR_complex.pdb"
+    },
+    {
+      "rank": 5,
+      "name": "NAP2-dPPR-dNAP1-SAR-FPR",
+      "origin": "LowNO_SAR_FPR_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "SAR",
+        "FPR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "CN1CC(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C1=O",
+      "properties": {
+        "smiles": "CN1CC(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C1=O",
+        "formula": "C45H44FN5O5",
+        "mw": 753.875,
+        "heavy_atoms": 56,
+        "hbd": 2,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 119.13,
+        "clogp": 4.543500000000003,
+        "fsp3": 0.3111111111111111,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      },
+      "torsdof": 5,
+      "dmmff_kcal": 1.86,
+      "vina_blind_exh8_kcal": -11.3,
+      "vina_blind_inter_kcal": -14.603,
+      "post_openmm_vina_inplace_kcal": -13.17,
+      "post_openmm_vina_opt_kcal": -13.803,
+      "post_openmm_vina_opt_inter_kcal": -17.838,
+      "ligand_efficiency_blind": 0.2018,
+      "ligand_efficiency_opt": 0.2465,
+      "openmm_refinement": {
+        "ligand_rmsd_A": 0.639,
+        "complex_energy_init_kcal": 33813.9,
+        "complex_energy_final_kcal": 23388.6,
+        "openmm_vacuum_strain_kcal": 16.98,
+        "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt"
+      },
+      "aqueous_strain_kcal": 24.97,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 24.97,
+        "bond_kcal": 1.61,
+        "angle_kcal": 8.84,
+        "torsion_kcal": 6.63,
+        "nonbonded_kcal": 7.89
+      },
+      "contacts_le_4p0A": {
+        "B": 45,
+        "C": 48
+      },
+      "hbonds_le_3p5A": {
+        "B": 2,
+        "C": 1
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 753.88,
+        "hbd": 2,
+        "hba": 5,
+        "clogp": 4.54,
+        "tpsa": 119.1,
+        "n_plus_o": 10,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 22.21,
+        "bar100_kcal": 15.0,
+        "trap_kcal": 0.34,
+        "hct_asym1_kcal": -30.77,
+        "min_3d_psa_A2": 110.5,
+        "hbd_q2b_max": 0.0828,
+        "imhb_tight_mem": 0.19,
+        "sasa_hbdH_mem_A2": 1.9,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 9.53,
+        "pgp_efflux_risk_calibrated": "MODERATE",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/06_NAP2-dPPR-dNAP1-SAR-FPR_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/06_NAP2-dPPR-dNAP1-SAR-FPR_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/06_NAP2-dPPR-dNAP1-SAR-FPR_complex.pdb"
+    },
+    {
+      "rank": 6,
+      "name": "NMe-NAP2-NMBEN3-NMe-dNAP1-PRO-SAR",
+      "origin": "ZeroDonor_NMe2_HBD0",
+      "seq": [
+        "NAP2",
+        "NMBEN3",
+        "NAP1",
+        "PRO",
+        "SAR"
+      ],
+      "invert_mask": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "smiles": "CN1CC(=O)N(C)[C@@H](Cc2ccc3ccccc3c2)C(=O)N(C)c2cccc(c2)C(=O)N(C)[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C1=O",
+      "properties": {
+        "smiles": "CN1CC(=O)N(C)[C@@H](Cc2ccc3ccccc3c2)C(=O)N(C)c2cccc(c2)C(=O)N(C)[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C1=O",
+        "formula": "C44H45N5O5",
+        "mw": 723.874,
+        "heavy_atoms": 54,
+        "hbd": 0,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 101.55000000000001,
+        "clogp": 5.1718000000000055,
+        "fsp3": 0.29545454545454547,
+        "rot_bonds": 4,
+        "max_ring_size": 17
+      },
+      "torsdof": 4,
+      "dmmff_kcal": 5.39,
+      "vina_blind_exh8_kcal": -10.554,
+      "vina_blind_inter_kcal": -13.023,
+      "post_openmm_vina_inplace_kcal": -9.827,
+      "post_openmm_vina_opt_kcal": -11.71,
+      "post_openmm_vina_opt_inter_kcal": -14.448,
+      "ligand_efficiency_blind": 0.1954,
+      "ligand_efficiency_opt": 0.2169,
+      "openmm_refinement": {
+        "ligand_rmsd_A": 0.59,
+        "complex_energy_init_kcal": 33723.8,
+        "complex_energy_final_kcal": 23695.2,
+        "openmm_vacuum_strain_kcal": 17.22,
+        "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt"
+      },
+      "aqueous_strain_kcal": 19.74,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 19.74,
+        "bond_kcal": -0.11,
+        "angle_kcal": 7.7,
+        "torsion_kcal": 2.7,
+        "nonbonded_kcal": 9.45
+      },
+      "contacts_le_4p0A": {
+        "B": 51,
+        "C": 61
+      },
+      "hbonds_le_3p5A": {
+        "B": 3,
+        "C": 1
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 723.87,
+        "hbd": 0,
+        "hba": 5,
+        "clogp": 5.17,
+        "tpsa": 101.6,
+        "n_plus_o": 10,
+        "max_ring_size": 17,
+        "ph74_charge": 0,
+        "bar85_kcal": 20.15,
+        "bar100_kcal": 12.99,
+        "trap_kcal": 0.28,
+        "hct_asym1_kcal": -26.87,
+        "min_3d_psa_A2": 97.0,
+        "hbd_q2b_max": 0.0,
+        "imhb_tight_mem": 0.0,
+        "sasa_hbdH_mem_A2": 0.0,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 8.65,
+        "pgp_efflux_risk_calibrated": "MODERATE",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/10_NMe-NAP2-NMBEN3-NMe-dNAP1-PRO-SAR_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/10_NMe-NAP2-NMBEN3-NMe-dNAP1-PRO-SAR_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/10_NMe-NAP2-NMBEN3-NMe-dNAP1-PRO-SAR_complex.pdb"
+    },
+    {
+      "rank": 7,
+      "name": "NAP2-dTIC-dNAP1-IDC-SAR",
+      "origin": "Bicyclic_T4_HBD2",
+      "seq": [
+        "NAP2",
+        "TIC",
+        "NAP1",
+        "IDC",
+        "SAR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "properties": {
+        "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+        "formula": "C48H43N5O5",
+        "mw": 769.9020000000002,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 119.13,
+        "clogp": 5.131200000000004,
+        "fsp3": 0.22916666666666666,
+        "rot_bonds": 4,
+        "max_ring_size": 15
+      },
+      "torsdof": 4,
+      "dmmff_kcal": 6.2,
+      "vina_blind_exh8_kcal": -9.918,
+      "vina_blind_inter_kcal": -12.238,
+      "post_openmm_vina_inplace_kcal": -10.485,
+      "post_openmm_vina_opt_kcal": -10.968,
+      "post_openmm_vina_opt_inter_kcal": -13.533,
+      "ligand_efficiency_blind": 0.171,
+      "ligand_efficiency_opt": 0.1891,
+      "openmm_refinement": {
+        "ligand_rmsd_A": 0.423,
+        "complex_energy_init_kcal": 29859.7,
+        "complex_energy_final_kcal": 25134.7,
+        "openmm_vacuum_strain_kcal": 7.62,
+        "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt"
+      },
+      "aqueous_strain_kcal": 19.65,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 19.65,
+        "bond_kcal": 2.38,
+        "angle_kcal": 8.91,
+        "torsion_kcal": 5.38,
+        "nonbonded_kcal": 2.99
+      },
+      "contacts_le_4p0A": {
+        "B": 43,
+        "C": 31
+      },
+      "hbonds_le_3p5A": {
+        "B": 0,
+        "C": 2
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 769.9,
+        "hbd": 2,
+        "hba": 5,
+        "clogp": 5.13,
+        "tpsa": 119.1,
+        "n_plus_o": 10,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 20.63,
+        "bar100_kcal": 13.34,
+        "trap_kcal": 0.28,
+        "hct_asym1_kcal": -29.33,
+        "min_3d_psa_A2": 115.3,
+        "hbd_q2b_max": 0.0861,
+        "imhb_tight_mem": 0.58,
+        "sasa_hbdH_mem_A2": 2.4,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 8.86,
+        "pgp_efflux_risk_calibrated": "MODERATE",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/07_NAP2-dTIC-dNAP1-IDC-SAR_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/07_NAP2-dTIC-dNAP1-IDC-SAR_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/07_NAP2-dTIC-dNAP1-IDC-SAR_complex.pdb"
+    },
+    {
+      "rank": 8,
+      "name": "NAP2-dPPR-dNAP1-OXO-PIP",
+      "origin": "PIP_Expanded_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "PIP"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "properties": {
+        "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C48H47N5O6",
+        "mw": 789.9330000000002,
+        "heavy_atoms": 59,
+        "hbd": 2,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 136.20000000000002,
+        "clogp": 5.044800000000004,
+        "fsp3": 0.3333333333333333,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      },
+      "torsdof": 5,
+      "dmmff_kcal": 0.0,
+      "vina_blind_exh8_kcal": -7.22,
+      "vina_blind_inter_kcal": -7.22,
+      "post_openmm_vina_inplace_kcal": -8.016,
+      "post_openmm_vina_opt_kcal": -9.268,
+      "post_openmm_vina_opt_inter_kcal": -11.977,
+      "ligand_efficiency_blind": 0.1224,
+      "ligand_efficiency_opt": 0.1571,
+      "openmm_refinement": {
+        "resumed": true
+      },
+      "aqueous_strain_kcal": 14.6,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 14.6,
+        "bond_kcal": 1.84,
+        "angle_kcal": 9.07,
+        "torsion_kcal": 0.15,
+        "nonbonded_kcal": 3.54
+      },
+      "contacts_le_4p0A": {
+        "B": 38,
+        "C": 48
+      },
+      "hbonds_le_3p5A": {
+        "B": 0,
+        "C": 0
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 789.93,
+        "hbd": 2,
+        "hba": 6,
+        "clogp": 5.04,
+        "tpsa": 136.2,
+        "n_plus_o": 11,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 22.27,
+        "bar100_kcal": 15.02,
+        "trap_kcal": 0.35,
+        "hct_asym1_kcal": -30.45,
+        "min_3d_psa_A2": 125.7,
+        "hbd_q2b_max": 0.0833,
+        "imhb_tight_mem": 0.77,
+        "sasa_hbdH_mem_A2": 1.2,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 9.56,
+        "pgp_efflux_risk_calibrated": "MODERATE",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/03_NAP2-dPPR-dNAP1-OXO-PIP_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/03_NAP2-dPPR-dNAP1-OXO-PIP_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/03_NAP2-dPPR-dNAP1-OXO-PIP_complex.pdb"
+    },
+    {
+      "rank": 9,
+      "name": "NAP2-dPPR-dNAP1-PRO-FPR",
+      "origin": "LowNO_FPR_PRO_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "PRO",
+        "FPR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "properties": {
+        "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C47H46FN5O5",
+        "mw": 779.9130000000001,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 119.12999999999998,
+        "clogp": 5.076100000000004,
+        "fsp3": 0.3404255319148936,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      },
+      "torsdof": 5,
+      "dmmff_kcal": 4.62,
+      "vina_blind_exh8_kcal": -8.625,
+      "vina_blind_inter_kcal": -11.146,
+      "post_openmm_vina_inplace_kcal": -8.333,
+      "post_openmm_vina_opt_kcal": -8.742,
+      "post_openmm_vina_opt_inter_kcal": -11.297,
+      "ligand_efficiency_blind": 0.1487,
+      "ligand_efficiency_opt": 0.1507,
+      "openmm_refinement": {
+        "ligand_rmsd_A": 0.209,
+        "complex_energy_init_kcal": 29625.9,
+        "complex_energy_final_kcal": 25640.5,
+        "openmm_vacuum_strain_kcal": 14.32,
+        "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt"
+      },
+      "aqueous_strain_kcal": 17.2,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 17.2,
+        "bond_kcal": 2.17,
+        "angle_kcal": 3.62,
+        "torsion_kcal": 5.64,
+        "nonbonded_kcal": 5.78
+      },
+      "contacts_le_4p0A": {
+        "B": 27,
+        "C": 29
+      },
+      "hbonds_le_3p5A": {
+        "B": 0,
+        "C": 0
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 779.91,
+        "hbd": 2,
+        "hba": 5,
+        "clogp": 5.08,
+        "tpsa": 119.1,
+        "n_plus_o": 10,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 20.28,
+        "bar100_kcal": 13.51,
+        "trap_kcal": 0.39,
+        "hct_asym1_kcal": -28.7,
+        "min_3d_psa_A2": 114.0,
+        "hbd_q2b_max": 0.081,
+        "imhb_tight_mem": 0.0,
+        "sasa_hbdH_mem_A2": 0.0,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 8.7,
+        "pgp_efflux_risk_calibrated": "MODERATE",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/05_NAP2-dPPR-dNAP1-PRO-FPR_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/05_NAP2-dPPR-dNAP1-PRO-FPR_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/05_NAP2-dPPR-dNAP1-PRO-FPR_complex.pdb"
+    },
+    {
+      "rank": 10,
+      "name": "NAP2-dPPR-NMe-dNAP1-OXO-FPR",
+      "origin": "SingleDonor_NMe_HBD1",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "FPR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "smiles": "CN1C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2CCC(=O)N2C(=O)[C@H]1Cc1cccc2ccccc12",
+      "properties": {
+        "smiles": "CN1C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2CCC(=O)N2C(=O)[C@H]1Cc1cccc2ccccc12",
+        "formula": "C48H46FN5O6",
+        "mw": 807.9229999999999,
+        "heavy_atoms": 60,
+        "hbd": 1,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 127.41,
+        "clogp": 4.944900000000005,
+        "fsp3": 0.3333333333333333,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      },
+      "torsdof": 5,
+      "dmmff_kcal": 1.93,
+      "vina_blind_exh8_kcal": -2.599,
+      "vina_blind_inter_kcal": -3.359,
+      "post_openmm_vina_inplace_kcal": -6.477,
+      "post_openmm_vina_opt_kcal": -6.61,
+      "post_openmm_vina_opt_inter_kcal": -8.542,
+      "ligand_efficiency_blind": 0.0433,
+      "ligand_efficiency_opt": 0.1102,
+      "openmm_refinement": {
+        "ligand_rmsd_A": 0.468,
+        "complex_energy_init_kcal": 49082.4,
+        "complex_energy_final_kcal": 24487.8,
+        "openmm_vacuum_strain_kcal": 18.51,
+        "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt"
+      },
+      "aqueous_strain_kcal": 22.87,
+      "strain_decomp": {
+        "total_aqueous_strain_kcal": 22.87,
+        "bond_kcal": 2.06,
+        "angle_kcal": 6.45,
+        "torsion_kcal": 10.58,
+        "nonbonded_kcal": 3.77
+      },
+      "contacts_le_4p0A": {
+        "B": 45,
+        "C": 46
+      },
+      "hbonds_le_3p5A": {
+        "B": 0,
+        "C": 2
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "metadock_permeability": {
+        "charge_mode_used": "mmff",
+        "mw": 807.92,
+        "hbd": 1,
+        "hba": 6,
+        "clogp": 4.94,
+        "tpsa": 127.4,
+        "n_plus_o": 11,
+        "max_ring_size": 15,
+        "ph74_charge": 0,
+        "bar85_kcal": 21.01,
+        "bar100_kcal": 14.29,
+        "trap_kcal": 0.35,
+        "hct_asym1_kcal": -29.35,
+        "min_3d_psa_A2": 119.6,
+        "hbd_q2b_max": 0.0774,
+        "imhb_tight_mem": 0.67,
+        "sasa_hbdH_mem_A2": 2.7,
+        "traffic_light_raw": "RED",
+        "traffic_light_calibrated": "GREEN",
+        "bar85_aimnet2_equiv_kcal": 9.02,
+        "pgp_efflux_risk_calibrated": "MODERATE",
+        "red_flags": [],
+        "yellow_flags": []
+      },
+      "docked_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/09_NAP2-dPPR-NMe-dNAP1-OXO-FPR_blind_docked.sdf",
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/09_NAP2-dPPR-NMe-dNAP1-OXO-FPR_openmm_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/permeable_validated/structures/09_NAP2-dPPR-NMe-dNAP1-OXO-FPR_complex.pdb"
+    }
+  ]
+}

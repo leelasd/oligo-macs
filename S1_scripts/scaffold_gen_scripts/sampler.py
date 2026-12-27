@@ -1,4 +1,5 @@
 from timeit import default_timer
+import math
 
 import numpy as np
 import scipy as sp
@@ -14,7 +15,7 @@ class BoltzmannAdaptiveSampler(object):
 
         assert len(points) == len(values)
 
-        self.delaunay = Delaunay(points) # , qhull_options='Q0 Q12 Qc QJ'
+        self.delaunay = Delaunay(points, incremental=True) # , qhull_options='Q0 Q12 Qc QJ'
         self.values = values
 
         self.kt = kt
@@ -46,7 +47,7 @@ class BoltzmannAdaptiveSampler(object):
 
         ###
         t = default_timer()
-        self.delaunay = Delaunay(np.concatenate([self.points, points]))
+        self.delaunay.add_points(points)
         self.values = np.concatenate([self.values, values])
         update_runtime = default_timer() - t
 
@@ -101,7 +102,7 @@ class BoltzmannAdaptiveSampler(object):
 
     @property
     def volumes(self):
-        return np.abs(np.linalg.det(self.points[self.simplices][:,1:,:] - self.points[self.simplices][:,[0],:]) / np.math.factorial(self.dims))
+        return np.abs(np.linalg.det(self.points[self.simplices][:,1:,:] - self.points[self.simplices][:,[0],:]) / math.factorial(self.dims))
 
 
     @property

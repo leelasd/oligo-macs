@@ -208,7 +208,7 @@ def build_monomer_bin_array(
 
 
         if give_priority:
-            monomer_priority_array[i] = np.where(residue_priorities == residue)[0]
+            monomer_priority_array[i] = int(np.where(residue_priorities == residue)[0][0])
 
 
         backbone = np.array(residue_params[residue]['backbone_indices'][2:-2])

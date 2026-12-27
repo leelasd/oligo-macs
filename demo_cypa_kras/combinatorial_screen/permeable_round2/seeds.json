@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    {
+      "name": "NAP2-dPPR-dNAP1-OXO-PRO",
+      "seq": ["NAP2", "PPR", "NAP1", "OXO", "PRO"],
+      "invert_mask": [0, 1, 1, 0, 0],
+      "nme_mask": [0, 0, 0, 0, 0]
+    },
+    {
+      "name": "NAP2-NMBEN3-dNAP1-PRO-SAR",
+      "seq": ["NAP2", "NMBEN3", "NAP1", "PRO", "SAR"],
+      "invert_mask": [0, 0, 1, 0, 0],
+      "nme_mask": [0, 0, 0, 0, 0]
+    },
+    {
+      "name": "NAP2-dTIC-dNAP1-IDC-SAR",
+      "seq": ["NAP2", "TIC", "NAP1", "IDC", "SAR"],
+      "invert_mask": [0, 1, 1, 0, 0],
+      "nme_mask": [0, 0, 0, 0, 0]
+    }
+  ]
+}

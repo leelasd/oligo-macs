@@ -361,7 +361,7 @@ if __name__ == '__main__':
 
             r_deps_atoms = [[int(r_dep), int(dep[0]), int(dep[1]), int(dep[2])] for r_dep, dep in zip(r_deps, deps[r_deps])]
 
-            r_deps_sele = np.zeros(len(deps), dtype=np.bool)
+            r_deps_sele = np.zeros(len(deps), dtype=bool)
             r_deps_sele[r_deps] = True
 
             mol_hyb = [(mol.GetAtomWithIdx(int(r_dep[1])).GetHybridization(), mol.GetAtomWithIdx(int(r_dep[2])).GetHybridization()) for r_dep in r_deps_atoms]
@@ -475,7 +475,7 @@ if __name__ == '__main__':
 
             _islands_r_deps_atoms = [r_dep_atoms for r_dep_atoms in r_deps_atoms if r_dep_atoms[0] not in stub_r_deps]
 
-            adj = np.zeros((len(_islands_r_deps_atoms), len(_islands_r_deps_atoms)), dtype=np.bool)
+            adj = np.zeros((len(_islands_r_deps_atoms), len(_islands_r_deps_atoms)), dtype=bool)
             for x, island_x in enumerate(_islands_r_deps_atoms):
                 for y, island_y in enumerate(_islands_r_deps_atoms):
                     if np.any([z in island_y for z in island_x]):

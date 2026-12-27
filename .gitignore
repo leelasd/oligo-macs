@@ -2,6 +2,10 @@
 .venv39/
 __pycache__/
 *.pyc
+*.egg-info/
+.pytest_cache/
 .DS_Store
 __MACOSX/
 *.log
+*_factorized_grid.npz
+.licenses/

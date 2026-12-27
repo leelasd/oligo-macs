@@ -61,7 +61,7 @@ def make_grid(pdb, grid_origin, grid_radius, grid_resolution):
     for xyz in tqdm.tqdm(xyzs):
         inv_grid_resolution = 1.0 / grid_resolution
 
-        r = np.linalg.norm(pdb_xyzs - xyz, axis=-1)
+        r = np.maximum(np.linalg.norm(pdb_xyzs - xyz, axis=-1), 0.5)
 
         for an, r0 in r0_dict.items():
 

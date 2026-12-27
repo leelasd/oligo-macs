@@ -403,7 +403,7 @@ def filter_loop_indexes_NCAA(
 
     #####
     # this will hold the clashing of each monomer
-    conformer_mask = np.ones((splice_loop_indecies.shape[0], len(xyzs)), dtype=np.bool)
+    conformer_mask = np.ones((splice_loop_indecies.shape[0], len(xyzs)), dtype=bool)
     #print(conformer_mask)
     # loop over the monomers we spliced on test if they clash with the target:
     for x, monomer in tqdm.tqdm(enumerate(prev_xyzs[1:])):

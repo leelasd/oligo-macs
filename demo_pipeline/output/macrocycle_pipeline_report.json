@@ -1,0 +1,147 @@
+{
+  "sequence": [
+    "BEN2",
+    "BGLY",
+    "AGLY"
+  ],
+  "chemotype": "acb",
+  "circular_offset": 2,
+  "smiles": "O=C1CCNC(=O)c2ccccc2NC(=O)CN1",
+  "properties": {
+    "smiles": "O=C1CCNC(=O)c2ccccc2NC(=O)CN1",
+    "formula": "C12H13N3O3",
+    "mw": 247.254,
+    "heavy_atoms": 18,
+    "total_atoms": 31,
+    "hbd": 3,
+    "hba": 3,
+    "tpsa": 87.30000000000001,
+    "clogp": -0.12520000000000014,
+    "max_ring_size": 11
+  },
+  "phase1_time_s": 0.1627254360000734,
+  "phase3_closure": {
+    "total_space": 2737600,
+    "total_hits_within_gap": 445,
+    "clashes_rejected": 0,
+    "best_indices": [
+      26,
+      398,
+      26
+    ],
+    "best_se3_gap_A": 0.600516501583804,
+    "best_kabsch_gap_A": 0.5883671252211287,
+    "elapsed_s": 0.10184875999993892
+  },
+  "phase4_ensemble": {
+    "n_embedded": 51,
+    "n_clusters": 4,
+    "min_mmff94s_kcal": 16.765187641150245,
+    "elapsed_s": 0.3441173030000755
+  },
+  "phase5_receptor": {
+    "ph": 7.4,
+    "n_heavy_atoms": 2403,
+    "n_hydrogens": 2360,
+    "pocket_center": [
+      -4.72,
+      -21.98853846153846,
+      -41.413923076923076
+    ],
+    "elapsed_s": 2.1703290420000485
+  },
+  "phase5_docking": {
+    "grid": {
+      "grid_build_s": 9.495888018000187,
+      "grid_size_mb": 13.176688,
+      "score_kcal": -48.449428635628806,
+      "poses_per_sec": 1698448.7953662877,
+      "interactions": {
+        "min_heavy_dist_A": 2.7834991307682966,
+        "heavy_clashes_lt_2p5A": 0,
+        "heavy_contacts_le_4p0A": 41,
+        "polar_hbond_contacts_le_3p5A": 4,
+        "centroid": [
+          -5.617506240287264,
+          -20.916256926058164,
+          -40.86520796036532
+        ]
+      },
+      "elapsed_s": 2.9266756359998
+    },
+    "vina": {
+      "scoring_function": "vina",
+      "affinity_kcal": -7.37,
+      "best_conf_id": 0,
+      "interactions": {
+        "min_heavy_dist_A": 2.891390090323303,
+        "heavy_clashes_lt_2p5A": 0,
+        "heavy_contacts_le_4p0A": 49,
+        "polar_hbond_contacts_le_3p5A": 7,
+        "centroid": [
+          -5.450500064425999,
+          -21.352444330851238,
+          -42.848888609144424
+        ]
+      },
+      "per_conformer": [
+        {
+          "conf_id": 0,
+          "affinity_kcal": -7.37,
+          "min_heavy_dist_A": 2.891390090323303,
+          "heavy_clashes": 0,
+          "hbond_contacts": 7
+        },
+        {
+          "conf_id": 1,
+          "affinity_kcal": -7.334,
+          "min_heavy_dist_A": 2.904007109006886,
+          "heavy_clashes": 0,
+          "hbond_contacts": 7
+        },
+        {
+          "conf_id": 2,
+          "affinity_kcal": -7.18,
+          "min_heavy_dist_A": 2.766993495023682,
+          "heavy_clashes": 0,
+          "hbond_contacts": 5
+        },
+        {
+          "conf_id": 3,
+          "affinity_kcal": -6.985,
+          "min_heavy_dist_A": 2.9147883879187537,
+          "heavy_clashes": 0,
+          "hbond_contacts": 7
+        }
+      ],
+      "elapsed_s": 11.81970860499996
+    }
+  },
+  "phase5_openmm_refinement": {
+    "complex_energy_init_kcal": 29284.99858987636,
+    "complex_energy_final_kcal": 25621.675901505998,
+    "bound_strain_kcal": 1.7369623061446902,
+    "ligand_shift_rmsd_A": 0.5742435109768255,
+    "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt",
+    "interactions": {
+      "min_heavy_dist_A": 2.7823318144746945,
+      "heavy_clashes_lt_2p5A": 0,
+      "heavy_contacts_le_4p0A": 43,
+      "polar_hbond_contacts_le_3p5A": 7,
+      "centroid": [
+        -5.224623513745657,
+        -21.275173932655093,
+        -42.83616728786401
+      ]
+    },
+    "elapsed_s": 6.326997125000162
+  },
+  "total_elapsed_s": 42.46011116,
+  "outputs": {
+    "designed_sdf": "/home/antigravity/leelasd/oligo-macs/demo_pipeline/output/designed_macrocycle.sdf",
+    "designed_pdb": "/home/antigravity/leelasd/oligo-macs/demo_pipeline/output/designed_macrocycle.pdb",
+    "docked_sdf": "/home/antigravity/leelasd/oligo-macs/demo_pipeline/output/docked_macrocycle_mpro.sdf",
+    "docked_pdb": "/home/antigravity/leelasd/oligo-macs/demo_pipeline/output/docked_macrocycle_mpro.pdb",
+    "complex_pdb": "/home/antigravity/leelasd/oligo-macs/demo_pipeline/output/docked_macrocycle_complex_mpro.pdb"
+  }
+}

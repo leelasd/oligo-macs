@@ -1,0 +1,404 @@
+{
+  "candidates": [
+    {
+      "name": "NAP2-dPPR-dNAP1-OXO-PRO",
+      "origin": "R1_Champion_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "PRO"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "props": {
+        "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C47H45N5O6",
+        "mw": 775.9060000000002,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 136.20000000000002,
+        "clogp": 4.654700000000004,
+        "fsp3": 0.3191489361702128,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "NAP2-dPPR-NAP1-OXO-PRO",
+      "origin": "StereoCliff_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "PRO"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "props": {
+        "smiles": "O=C1N[C@@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C47H45N5O6",
+        "mw": 775.9060000000002,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 136.20000000000002,
+        "clogp": 4.654700000000004,
+        "fsp3": 0.3191489361702128,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "NAP2-dPPR-dNAP1-OXO-PIP",
+      "origin": "PIP_Expanded_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "PIP"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "props": {
+        "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2CCCC[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C48H47N5O6",
+        "mw": 789.9330000000002,
+        "heavy_atoms": 59,
+        "hbd": 2,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 136.20000000000002,
+        "clogp": 5.044800000000004,
+        "fsp3": 0.3333333333333333,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "NAP2-dPPR-dNAP1-OXO-FPR",
+      "origin": "FPR_Expanded_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "FPR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "props": {
+        "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2C(=O)CC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C47H44FN5O6",
+        "mw": 793.8960000000002,
+        "heavy_atoms": 59,
+        "hbd": 2,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 136.20000000000002,
+        "clogp": 4.602700000000003,
+        "fsp3": 0.3191489361702128,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "NAP2-dPPR-dNAP1-PRO-FPR",
+      "origin": "LowNO_FPR_PRO_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "PRO",
+        "FPR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+      "props": {
+        "smiles": "O=C1N[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@H]12",
+        "formula": "C47H46FN5O5",
+        "mw": 779.9130000000001,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 119.12999999999998,
+        "clogp": 5.076100000000004,
+        "fsp3": 0.3404255319148936,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "NAP2-dPPR-dNAP1-SAR-FPR",
+      "origin": "LowNO_SAR_FPR_HBD2",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "SAR",
+        "FPR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "CN1CC(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C1=O",
+      "props": {
+        "smiles": "CN1CC(=O)N2C[C@H](F)C[C@H]2C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2C[C@H](c3ccccc3)C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C1=O",
+        "formula": "C45H44FN5O5",
+        "mw": 753.875,
+        "heavy_atoms": 56,
+        "hbd": 2,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 119.13,
+        "clogp": 4.543500000000003,
+        "fsp3": 0.3111111111111111,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "NAP2-dTIC-dNAP1-IDC-SAR",
+      "origin": "Bicyclic_T4_HBD2",
+      "seq": [
+        "NAP2",
+        "TIC",
+        "NAP1",
+        "IDC",
+        "SAR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "props": {
+        "smiles": "CN1CC(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+        "formula": "C48H43N5O5",
+        "mw": 769.9020000000002,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 119.13,
+        "clogp": 5.131200000000004,
+        "fsp3": 0.22916666666666666,
+        "rot_bonds": 4,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "dNAP2-dTIC-dNAP1-IDC-SAR",
+      "origin": "Bicyclic_Stereo_HBD2",
+      "seq": [
+        "NAP2",
+        "TIC",
+        "NAP1",
+        "IDC",
+        "SAR"
+      ],
+      "invert_mask": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "smiles": "CN1CC(=O)N[C@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+      "props": {
+        "smiles": "CN1CC(=O)N[C@H](Cc2ccc3ccccc3c2)C(=O)N2Cc3ccccc3C[C@@H]2C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N2c3ccccc3C[C@H]2C1=O",
+        "formula": "C48H43N5O5",
+        "mw": 769.9020000000002,
+        "heavy_atoms": 58,
+        "hbd": 2,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 119.13,
+        "clogp": 5.131200000000004,
+        "fsp3": 0.22916666666666666,
+        "rot_bonds": 4,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "NAP2-dPPR-NMe-dNAP1-OXO-FPR",
+      "origin": "SingleDonor_NMe_HBD1",
+      "seq": [
+        "NAP2",
+        "PPR",
+        "NAP1",
+        "OXO",
+        "FPR"
+      ],
+      "invert_mask": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "smiles": "CN1C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2CCC(=O)N2C(=O)[C@H]1Cc1cccc2ccccc12",
+      "props": {
+        "smiles": "CN1C(=O)[C@H]2C[C@@H](c3ccccc3)CN2C(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@@H]2CCC(=O)N2C(=O)[C@H]1Cc1cccc2ccccc12",
+        "formula": "C48H46FN5O6",
+        "mw": 807.9229999999999,
+        "heavy_atoms": 60,
+        "hbd": 1,
+        "hba": 6,
+        "n_plus_o": 11,
+        "tpsa": 127.41,
+        "clogp": 4.944900000000005,
+        "fsp3": 0.3333333333333333,
+        "rot_bonds": 5,
+        "max_ring_size": 15
+      }
+    },
+    {
+      "name": "NMe-NAP2-NMBEN3-NMe-dNAP1-PRO-SAR",
+      "origin": "ZeroDonor_NMe2_HBD0",
+      "seq": [
+        "NAP2",
+        "NMBEN3",
+        "NAP1",
+        "PRO",
+        "SAR"
+      ],
+      "invert_mask": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "nme_mask": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "smiles": "CN1CC(=O)N(C)[C@@H](Cc2ccc3ccccc3c2)C(=O)N(C)c2cccc(c2)C(=O)N(C)[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C1=O",
+      "props": {
+        "smiles": "CN1CC(=O)N(C)[C@@H](Cc2ccc3ccccc3c2)C(=O)N(C)c2cccc(c2)C(=O)N(C)[C@H](Cc2cccc3ccccc23)C(=O)N2CCC[C@H]2C1=O",
+        "formula": "C44H45N5O5",
+        "mw": 723.874,
+        "heavy_atoms": 54,
+        "hbd": 0,
+        "hba": 5,
+        "n_plus_o": 10,
+        "tpsa": 101.55000000000001,
+        "clogp": 5.1718000000000055,
+        "fsp3": 0.29545454545454547,
+        "rot_bonds": 4,
+        "max_ring_size": 17
+      }
+    }
+  ]
+}

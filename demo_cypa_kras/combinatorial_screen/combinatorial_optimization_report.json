@@ -1,0 +1,476 @@
+{
+  "target_pdb": "8TBM (KRAS G12V Chain B + Cyclophilin A Chain C, 1.57 A, Revolution Medicines)",
+  "receptor_pdbqt": "demo_cypa_kras/receptor/CypA_KRAS_G12V_8TBM_ph7.4.pdbqt",
+  "docking_box_center": [
+    2.856,
+    -13.017,
+    -32.059
+  ],
+  "docking_box_size_A": [
+    20.0,
+    26.0,
+    18.0
+  ],
+  "fair_screen_constraints": {
+    "max_mw_da": 900.0,
+    "max_heavy_atoms": 66,
+    "excluded_pahs": [
+      "PYR3",
+      "ANT9"
+    ],
+    "monomer_source": "S1_scripts/scaffold_gen_scripts/params.py (non-_pp drug-like monomers only)"
+  },
+  "reference_rmc7977": {
+    "ccd_id": "ZNI",
+    "mw_da": 865.11,
+    "heavy_atoms": 62,
+    "hbd": 2,
+    "max_ring_size": 18,
+    "torsdof": 8,
+    "vina_vacuum_etkdg_3conf_25k_kcal": -11.64,
+    "vina_crystal_inplace_kcal": -15.01,
+    "vina_crystal_local_opt_kcal": -15.4,
+    "vina_crystal_redock_exh8_kcal": -15.71,
+    "redock_rmsd_A": 0.34,
+    "aqueous_strain_kcal": 14.09,
+    "contacts_le_4p0A": {
+      "B": 49,
+      "C": 86
+    },
+    "hbonds_le_3p5A": {
+      "B": 0,
+      "C": 8
+    },
+    "heavy_clashes_lt_2p5A": 0
+  },
+  "campaign_summary": {
+    "total_scaffolds_screened": 210,
+    "evolution_stages": [
+      "Stage 1: Initial 3-candidate CypA:KRAS benchmark (best Cand 3: -10.88 blind / -11.82 post-OpenMM)",
+      "Stage 2: Broad 5-mer/6-mer shape & heterocycle screen (discovered compact-core + flexible-arm rule & BEN3-PPR-NAP1-NAP2-SAR: -13.26 blind exh=8, 6 H-bonds)",
+      "Stage 3: 18-membered beta-backbone & linear NAP2-dNAP1-NAP2 SAR cliff (discovered BEN3-NAP2-dNAP1-NAP2-B3PHE: -14.55 blind exh=8 / -14.79 post-OpenMM)",
+      "Stage 4: Low-torsion CypA pipecolate bioisostere screen (discovered global-min BEN3/BEN4-NAP2-dNAP1-NAP2-PIP: -14.10 to -14.35, T=6, HBD=4, 62 heavy atoms)",
+      "Stage 5: Alternating-L/D quad-aryl compact 15/16-ring series (discovered global-min NAP2-dNAP1-NAP2-dNAP1-BGLY: -14.82 blind exh=8 / -15.44 post-OpenMM opt, strain 15.37 kcal/mol, 0 clashes)"
+    ]
+  },
+  "validated_champions": [
+    {
+      "rank": 1,
+      "name": "NAP2-dNAP1-NAP2-dNAP1-BGLY",
+      "family": "Alternating-L/D Quad-Aryl 16-Ring",
+      "seq": [
+        "NAP2",
+        "NAP1",
+        "NAP2",
+        "NAP1",
+        "BGLY"
+      ],
+      "invert_mask": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "torsdof": 8,
+      "dmmff_kcal": 0.8,
+      "vina_blind_exh8_kcal": -14.82,
+      "vina_blind_inter_kcal": -21.75,
+      "post_openmm_vina_inplace_kcal": -14.71,
+      "post_openmm_vina_opt_kcal": -15.44,
+      "post_openmm_vina_opt_inter_kcal": -22.66,
+      "aqueous_strain_kcal": 15.37,
+      "strain_decomp": {
+        "Bond": 0.49,
+        "Angle": 0.48,
+        "Torsion": 4.07,
+        "Nonbonded": 10.33
+      },
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/validated_champions/NAP2-dNAP1-NAP2-dNAP1-BGLY_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/validated_champions/NAP2-dNAP1-NAP2-dNAP1-BGLY_complex_8TBM.pdb",
+      "smiles": "O=C1CCNC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)N1",
+      "properties": {
+        "smiles": "O=C1CCNC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)N1",
+        "formula": "C55H49N5O5",
+        "mw": 860.0269999999999,
+        "heavy_atoms": 65,
+        "hbd": 5,
+        "hba": 5,
+        "tpsa": 145.5,
+        "clogp": 7.029100000000006,
+        "fsp3": 0.18181818181818182,
+        "rot_bonds": 8,
+        "max_ring_size": 16
+      },
+      "ligand_efficiency_blind": 0.228,
+      "ligand_efficiency_opt": 0.238,
+      "contacts_le_4p0A": {
+        "B": 72,
+        "C": 89
+      },
+      "hbonds_le_3p5A": {
+        "B": 1,
+        "C": 0
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "contacting_residues_le_4p0A": {
+        "B": [
+          "ILE36(3.6A)",
+          "GLU37(3.2A)",
+          "THR58(3.8A)",
+          "ALA59(3.0A)",
+          "TYR64(3.2A)",
+          "MET67(3.1A)",
+          "ARG68(3.6A)",
+          "TYR71(3.3A)"
+        ],
+        "C": [
+          "ARG55(3.8A)",
+          "ILE57(3.6A)",
+          "PHE60(3.1A)",
+          "MET61(3.5A)",
+          "GLN63(3.6A)",
+          "ALA101(3.7A)",
+          "PHE113(3.9A)",
+          "TRP121(3.5A)",
+          "LEU122(3.8A)",
+          "HIS126(3.7A)",
+          "ARG148(3.2A)"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "name": "BEN3-NAP2-dNAP1-NAP2-B3PHE",
+      "family": "Meta-Aryl 18-Ring Beta-Phe",
+      "seq": [
+        "BEN3",
+        "NAP2",
+        "NAP1",
+        "NAP2",
+        "B3PHE"
+      ],
+      "invert_mask": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "torsdof": 8,
+      "dmmff_kcal": 4.0,
+      "vina_blind_exh8_kcal": -14.55,
+      "vina_blind_inter_kcal": -21.35,
+      "post_openmm_vina_inplace_kcal": -14.26,
+      "post_openmm_vina_opt_kcal": -14.79,
+      "post_openmm_annealed_blind_exh8_kcal": -14.59,
+      "aqueous_strain_kcal": 25.31,
+      "strain_decomp": {
+        "Bond": 0.4,
+        "Angle": 6.08,
+        "Torsion": 7.44,
+        "Nonbonded": 11.39
+      },
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/validated_champions/BEN3-NAP2-dNAP1-NAP2-B3PHE_saved_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/validated_champions/BEN3-NAP2-dNAP1-NAP2-B3PHE_saved_complex_8TBM.pdb",
+      "smiles": "O=C1C[C@H](Cc2ccccc2)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)c2cccc(c2)N1",
+      "properties": {
+        "smiles": "O=C1C[C@H](Cc2ccccc2)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)c2cccc(c2)N1",
+        "formula": "C56H49N5O5",
+        "mw": 872.038,
+        "heavy_atoms": 66,
+        "hbd": 5,
+        "hba": 5,
+        "tpsa": 145.5,
+        "clogp": 8.012000000000008,
+        "fsp3": 0.16071428571428573,
+        "rot_bonds": 8,
+        "max_ring_size": 18
+      },
+      "ligand_efficiency_blind": 0.22,
+      "ligand_efficiency_opt": 0.224,
+      "contacts_le_4p0A": {
+        "B": 69,
+        "C": 83
+      },
+      "hbonds_le_3p5A": {
+        "B": 1,
+        "C": 2
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "contacting_residues_le_4p0A": {
+        "B": [
+          "THR35(3.8A)",
+          "ILE36(3.1A)",
+          "GLU37(3.1A)",
+          "ALA59(3.2A)",
+          "GLN61(3.1A)",
+          "TYR64(2.7A)",
+          "MET67(3.4A)",
+          "GLN70(3.8A)",
+          "TYR71(3.8A)"
+        ],
+        "C": [
+          "ARG55(2.9A)",
+          "ILE57(3.7A)",
+          "PRO58(4.0A)",
+          "PHE60(3.3A)",
+          "MET61(3.5A)",
+          "GLN63(3.7A)",
+          "ASN102(3.4A)",
+          "TRP121(3.4A)",
+          "LEU122(3.8A)",
+          "LYS125(4.0A)",
+          "HIS126(3.6A)",
+          "ARG148(3.5A)"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "name": "NAP2-dNAP1-NAP2-dNAP1-AGLY",
+      "family": "Alternating-L/D Quad-Aryl 15-Ring",
+      "seq": [
+        "NAP2",
+        "NAP1",
+        "NAP2",
+        "NAP1",
+        "AGLY"
+      ],
+      "invert_mask": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "torsdof": 8,
+      "dmmff_kcal": 5.7,
+      "vina_blind_exh8_kcal": -14.52,
+      "vina_blind_inter_kcal": -21.3,
+      "post_openmm_vina_inplace_kcal": -13.85,
+      "post_openmm_vina_opt_kcal": -14.22,
+      "aqueous_strain_kcal": 21.77,
+      "strain_decomp": {
+        "Bond": 0.69,
+        "Angle": 5.87,
+        "Torsion": 3.09,
+        "Nonbonded": 12.12
+      },
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/validated_champions/NAP2-dNAP1-NAP2-dNAP1-AGLY_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/validated_champions/NAP2-dNAP1-NAP2-dNAP1-AGLY_complex_8TBM.pdb",
+      "smiles": "O=C1CNC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)N1",
+      "properties": {
+        "smiles": "O=C1CNC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)NC(=O)[C@@H](Cc2cccc3ccccc23)NC(=O)[C@H](Cc2ccc3ccccc3c2)N1",
+        "formula": "C54H47N5O5",
+        "mw": 846.0000000000001,
+        "heavy_atoms": 64,
+        "hbd": 5,
+        "hba": 5,
+        "tpsa": 145.5,
+        "clogp": 6.639000000000005,
+        "fsp3": 0.16666666666666666,
+        "rot_bonds": 8,
+        "max_ring_size": 15
+      },
+      "ligand_efficiency_blind": 0.227,
+      "ligand_efficiency_opt": 0.222,
+      "contacts_le_4p0A": {
+        "B": 93,
+        "C": 53
+      },
+      "hbonds_le_3p5A": {
+        "B": 0,
+        "C": 0
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "contacting_residues_le_4p0A": {
+        "B": [
+          "PRO34(3.8A)",
+          "THR35(3.5A)",
+          "ILE36(3.3A)",
+          "GLU37(3.2A)",
+          "THR58(3.8A)",
+          "ALA59(3.0A)",
+          "GLN61(3.2A)",
+          "TYR64(3.1A)",
+          "MET67(3.2A)",
+          "ARG68(3.7A)",
+          "TYR71(3.3A)"
+        ],
+        "C": [
+          "ILE57(3.6A)",
+          "PRO58(3.5A)",
+          "PHE60(3.3A)",
+          "MET61(3.4A)",
+          "ASN102(3.6A)",
+          "PHE113(3.7A)",
+          "THR119(3.8A)",
+          "TRP121(3.8A)",
+          "LEU122(3.5A)",
+          "HIS126(3.5A)",
+          "ARG148(3.3A)"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "name": "BEN3-NAP2-dNAP1-NAP2-PIP",
+      "family": "Low-HBD / Low-Torsion Pipecolate 17-Ring",
+      "seq": [
+        "BEN3",
+        "NAP2",
+        "NAP1",
+        "NAP2",
+        "PIP"
+      ],
+      "invert_mask": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "torsdof": 6,
+      "dmmff_kcal": 0.5,
+      "vina_blind_exh8_kcal": -14.1,
+      "vina_blind_inter_kcal": -19.05,
+      "post_openmm_vina_inplace_kcal": -13.26,
+      "post_openmm_vina_opt_kcal": -14.25,
+      "post_openmm_redock_exh8_kcal": -14.35,
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/validated_champions/BEN3-NAP2-dNAP1-NAP2-PIP_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/validated_champions/BEN3-NAP2-dNAP1-NAP2-PIP_complex_8TBM.pdb",
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCCC[C@H]2C(=O)Nc2cccc1c2",
+      "properties": {
+        "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCCC[C@H]2C(=O)Nc2cccc1c2",
+        "formula": "C52H47N5O5",
+        "mw": 821.9779999999998,
+        "heavy_atoms": 62,
+        "hbd": 4,
+        "hba": 5,
+        "tpsa": 136.71,
+        "clogp": 7.275500000000007,
+        "fsp3": 0.21153846153846154,
+        "rot_bonds": 6,
+        "max_ring_size": 17
+      },
+      "ligand_efficiency_blind": 0.227,
+      "ligand_efficiency_opt": 0.23,
+      "contacts_le_4p0A": {
+        "B": 53,
+        "C": 63
+      },
+      "hbonds_le_3p5A": {
+        "B": 1,
+        "C": 1
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "contacting_residues_le_4p0A": {
+        "B": [
+          "THR35(4.0A)",
+          "ILE36(3.4A)",
+          "GLU37(3.5A)",
+          "GLN61(3.4A)",
+          "TYR64(3.2A)",
+          "MET67(3.4A)",
+          "GLN70(2.9A)",
+          "TYR71(3.7A)"
+        ],
+        "C": [
+          "ILE57(3.6A)",
+          "GLY59(3.7A)",
+          "PHE60(3.2A)",
+          "MET61(3.6A)",
+          "ALA117(3.8A)",
+          "LYS118(3.9A)",
+          "TRP121(3.3A)",
+          "LEU122(3.9A)",
+          "ARG148(2.9A)"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "name": "BEN4-NAP2-dNAP1-NAP2-PIP",
+      "family": "Low-HBD / Low-Strain Para-Aryl Pipecolate 18-Ring",
+      "seq": [
+        "BEN4",
+        "NAP2",
+        "NAP1",
+        "NAP2",
+        "PIP"
+      ],
+      "invert_mask": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "torsdof": 6,
+      "dmmff_kcal": 0.0,
+      "vina_blind_exh8_kcal": -13.83,
+      "vina_blind_inter_kcal": -18.68,
+      "post_openmm_vina_inplace_kcal": -12.92,
+      "post_openmm_vina_opt_kcal": -13.83,
+      "aqueous_strain_kcal": 16.72,
+      "strain_decomp": {
+        "Bond": 0.13,
+        "Angle": -1.17,
+        "Torsion": 3.39,
+        "Nonbonded": 14.37
+      },
+      "refined_sdf": "demo_cypa_kras/combinatorial_screen/validated_champions/BEN4-NAP2-dNAP1-NAP2-PIP_refined.sdf",
+      "complex_pdb": "demo_cypa_kras/combinatorial_screen/validated_champions/BEN4-NAP2-dNAP1-NAP2-PIP_complex_8TBM.pdb",
+      "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCCC[C@H]2C(=O)Nc2ccc1cc2",
+      "properties": {
+        "smiles": "O=C1N[C@@H](Cc2ccc3ccccc3c2)C(=O)N[C@H](Cc2cccc3ccccc23)C(=O)N[C@@H](Cc2ccc3ccccc3c2)C(=O)N2CCCC[C@H]2C(=O)Nc2ccc1cc2",
+        "formula": "C52H47N5O5",
+        "mw": 821.9779999999998,
+        "heavy_atoms": 62,
+        "hbd": 4,
+        "hba": 5,
+        "tpsa": 136.71,
+        "clogp": 7.275500000000007,
+        "fsp3": 0.21153846153846154,
+        "rot_bonds": 6,
+        "max_ring_size": 18
+      },
+      "ligand_efficiency_blind": 0.223,
+      "ligand_efficiency_opt": 0.223,
+      "contacts_le_4p0A": {
+        "B": 64,
+        "C": 56
+      },
+      "hbonds_le_3p5A": {
+        "B": 1,
+        "C": 2
+      },
+      "heavy_clashes_lt_2p5A": 0,
+      "contacting_residues_le_4p0A": {
+        "B": [
+          "PRO34(3.8A)",
+          "THR35(3.6A)",
+          "ILE36(3.3A)",
+          "GLU37(3.3A)",
+          "ALA59(3.9A)",
+          "GLN61(3.5A)",
+          "TYR64(3.2A)",
+          "MET67(3.3A)",
+          "GLN70(3.0A)",
+          "TYR71(3.7A)"
+        ],
+        "C": [
+          "ILE57(3.5A)",
+          "PHE60(3.2A)",
+          "MET61(3.3A)",
+          "LYS118(3.5A)",
+          "GLU120(3.5A)",
+          "TRP121(3.5A)",
+          "LEU122(3.9A)",
+          "ARG148(2.9A)"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "sequence": [
+    "BEN2",
+    "PIP",
+    "VAL",
+    "PHE",
+    "AGLY"
+  ],
+  "chemotype": "aaaac",
+  "circular_offset": 1,
+  "smiles": "CC(C)[C@@H]1NC(=O)[C@@H]2CCCCN2C(=O)c2ccccc2NC(=O)CNC(=O)[C@H](Cc2ccccc2)NC1=O",
+  "properties": {
+    "smiles": "CC(C)[C@@H]1NC(=O)[C@@H]2CCCCN2C(=O)c2ccccc2NC(=O)CNC(=O)[C@H](Cc2ccccc2)NC1=O",
+    "formula": "C29H35N5O5",
+    "mw": 533.6290000000001,
+    "heavy_atoms": 39,
+    "total_atoms": 74,
+    "hbd": 4,
+    "hba": 5,
+    "tpsa": 136.71,
+    "clogp": 1.6179000000000017,
+    "max_ring_size": 16
+  },
+  "phase1_time_s": 0.2821346069986248,
+  "phase3_closure": {
+    "total_space": 1687626000,
+    "total_hits_within_gap": 46751,
+    "clashes_rejected": 0,
+    "best_indices": [
+      8,
+      2,
+      71,
+      7,
+      76
+    ],
+    "best_se3_gap_A": 0.4517876016132964,
+    "best_kabsch_gap_A": 0.37346177938057906,
+    "elapsed_s": 1.9023193930006528
+  },
+  "phase4_ensemble": {
+    "n_embedded": 51,
+    "n_clusters": 4,
+    "min_mmff94s_kcal": 104.22787365573996,
+    "elapsed_s": 3.380809625999973
+  },
+  "phase5_receptor": {
+    "ph": 7.4,
+    "n_heavy_atoms": 2608,
+    "n_hydrogens": 2563,
+    "pocket_center": [
+      2.855612903225806,
+      -13.017370967741938,
+      -32.05870967741936
+    ],
+    "elapsed_s": 2.2253667089999
+  },
+  "phase5_docking": {
+    "grid": {
+      "grid_build_s": 6.725334861999727,
+      "grid_size_mb": 28.005264,
+      "score_kcal": 17.631060048302725,
+      "poses_per_sec": 824253.4319351577,
+      "interactions": {
+        "min_heavy_dist_A": 2.869336455235758,
+        "heavy_clashes_lt_2p5A": 0,
+        "heavy_contacts_le_4p0A": 80,
+        "polar_hbond_contacts_le_3p5A": 1,
+        "per_chain_contacts_le_4p0A": {
+          "B": 32,
+          "C": 48
+        },
+        "per_chain_hbonds_le_3p5A": {
+          "B": 1,
+          "C": 0
+        },
+        "centroid": [
+          4.284872948512829,
+          -12.27448453425104,
+          -31.12198026388833
+        ]
+      },
+      "elapsed_s": 1.806840103000468
+    },
+    "vina": {
+      "scoring_function": "vina",
+      "affinity_kcal": -8.937,
+      "best_conf_id": 0,
+      "interactions": {
+        "min_heavy_dist_A": 2.4471990089374636,
+        "heavy_clashes_lt_2p5A": 1,
+        "heavy_contacts_le_4p0A": 76,
+        "polar_hbond_contacts_le_3p5A": 3,
+        "per_chain_contacts_le_4p0A": {
+          "B": 45,
+          "C": 31
+        },
+        "per_chain_hbonds_le_3p5A": {
+          "B": 3,
+          "C": 0
+        },
+        "centroid": [
+          3.505487178834394,
+          -13.256846110026041,
+          -32.27748709458571
+        ]
+      },
+      "per_conformer": [
+        {
+          "conf_id": 0,
+          "affinity_kcal": -8.937,
+          "min_heavy_dist_A": 2.4471990089374636,
+          "heavy_clashes": 1,
+          "hbond_contacts": 3
+        },
+        {
+          "conf_id": 1,
+          "affinity_kcal": -8.749,
+          "min_heavy_dist_A": 2.810878559261921,
+          "heavy_clashes": 0,
+          "hbond_contacts": 1
+        },
+        {
+          "conf_id": 2,
+          "affinity_kcal": -8.562,
+          "min_heavy_dist_A": 2.803618638501717,
+          "heavy_clashes": 0,
+          "hbond_contacts": 2
+        },
+        {
+          "conf_id": 3,
+          "affinity_kcal": -6.252,
+          "min_heavy_dist_A": 3.047409389810529,
+          "heavy_clashes": 0,
+          "hbond_contacts": 0
+        }
+      ],
+      "elapsed_s": 56.37260488999982
+    }
+  },
+  "phase5_openmm_refinement": {
+    "complex_energy_init_kcal": 58640.11987405525,
+    "complex_energy_final_kcal": 23592.455968171642,
+    "bound_strain_kcal": 10.47492860035848,
+    "ligand_shift_rmsd_A": 0.786784606256811,
+    "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt",
+    "interactions": {
+      "min_heavy_dist_A": 2.6699042029122166,
+      "heavy_clashes_lt_2p5A": 0,
+      "heavy_contacts_le_4p0A": 73,
+      "polar_hbond_contacts_le_3p5A": 3,
+      "per_chain_contacts_le_4p0A": {
+        "B": 43,
+        "C": 30
+      },
+      "per_chain_hbonds_le_3p5A": {
+        "B": 3,
+        "C": 0
+      },
+      "centroid": [
+        3.5370756626521596,
+        -13.203393009578795,
+        -32.19506041917532
+      ]
+    },
+    "elapsed_s": 6.424369178000234
+  },
+  "total_elapsed_s": 87.17484525200052,
+  "outputs": {
+    "designed_sdf": "/home/antigravity/leelasd/oligo-macs/demo_cypa_kras/cand1_BEN2_PIP_VAL_PHE_AGLY/output/designed_cand1_BEN2_PIP_VAL_PHE_AGLY.sdf",
+    "designed_pdb": "/home/antigravity/leelasd/oligo-macs/demo_cypa_kras/cand1_BEN2_PIP_VAL_PHE_AGLY/output/designed_cand1_BEN2_PIP_VAL_PHE_AGLY.pdb",
+    "docked_sdf": "/home/antigravity/leelasd/oligo-macs/demo_cypa_kras/cand1_BEN2_PIP_VAL_PHE_AGLY/output/docked_cand1_BEN2_PIP_VAL_PHE_AGLY_mpro.sdf",
+    "docked_pdb": "/home/antigravity/leelasd/oligo-macs/demo_cypa_kras/cand1_BEN2_PIP_VAL_PHE_AGLY/output/docked_cand1_BEN2_PIP_VAL_PHE_AGLY_mpro.pdb",
+    "complex_pdb": "/home/antigravity/leelasd/oligo-macs/demo_cypa_kras/cand1_BEN2_PIP_VAL_PHE_AGLY/output/docked_cand1_BEN2_PIP_VAL_PHE_AGLY_complex_mpro.pdb"
+  }
+}

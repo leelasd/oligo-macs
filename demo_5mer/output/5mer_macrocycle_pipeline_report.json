@@ -1,0 +1,179 @@
+{
+  "sequence": [
+    "BEN2",
+    "AGLY",
+    "BGLY",
+    "SAR",
+    "AGLY"
+  ],
+  "chemotype": "aacab",
+  "circular_offset": 3,
+  "smiles": "CN1CC(=O)NCC(=O)Nc2ccccc2C(=O)NCC(=O)NCCC1=O",
+  "properties": {
+    "smiles": "CN1CC(=O)NCC(=O)Nc2ccccc2C(=O)NCC(=O)NCCC1=O",
+    "formula": "C17H21N5O5",
+    "mw": 375.3850000000002,
+    "heavy_atoms": 27,
+    "total_atoms": 48,
+    "hbd": 4,
+    "hba": 5,
+    "tpsa": 136.71,
+    "clogp": -1.5505999999999975,
+    "max_ring_size": 17
+  },
+  "phase1_time_s": 0.19979577100048118,
+  "phase3_closure": {
+    "total_space": 5269880000,
+    "total_hits_within_gap": 24245,
+    "clashes_rejected": 10,
+    "best_indices": [
+      10,
+      55,
+      226,
+      37,
+      47
+    ],
+    "best_se3_gap_A": 0.1515973470065951,
+    "best_kabsch_gap_A": 0.23946242919764463,
+    "elapsed_s": 3.759999846000028
+  },
+  "phase4_ensemble": {
+    "n_embedded": 51,
+    "n_clusters": 8,
+    "min_mmff94s_kcal": 28.217047641952135,
+    "elapsed_s": 1.1339071909997074
+  },
+  "phase5_receptor": {
+    "ph": 7.4,
+    "n_heavy_atoms": 2403,
+    "n_hydrogens": 2360,
+    "pocket_center": [
+      -4.72,
+      -21.98853846153846,
+      -41.413923076923076
+    ],
+    "elapsed_s": 2.106637213999875
+  },
+  "phase5_docking": {
+    "grid": {
+      "grid_build_s": 3.243410993999987,
+      "grid_size_mb": 13.176688,
+      "score_kcal": -64.69661445195476,
+      "poses_per_sec": 908430.1878621861,
+      "interactions": {
+        "min_heavy_dist_A": 2.7337553979411595,
+        "heavy_clashes_lt_2p5A": 0,
+        "heavy_contacts_le_4p0A": 44,
+        "polar_hbond_contacts_le_3p5A": 5,
+        "centroid": [
+          -5.6957549175657824,
+          -20.358310166337986,
+          -41.99242279681181
+        ]
+      },
+      "elapsed_s": 2.7174783629998274
+    },
+    "vina": {
+      "scoring_function": "vina",
+      "affinity_kcal": -8.896,
+      "best_conf_id": 2,
+      "interactions": {
+        "min_heavy_dist_A": 2.9235546168923583,
+        "heavy_clashes_lt_2p5A": 0,
+        "heavy_contacts_le_4p0A": 63,
+        "polar_hbond_contacts_le_3p5A": 10,
+        "centroid": [
+          -4.5651851889021975,
+          -20.521555582682293,
+          -40.89674038357205
+        ]
+      },
+      "per_conformer": [
+        {
+          "conf_id": 2,
+          "affinity_kcal": -8.896,
+          "min_heavy_dist_A": 2.9235546168923583,
+          "heavy_clashes": 0,
+          "hbond_contacts": 10
+        },
+        {
+          "conf_id": 4,
+          "affinity_kcal": -8.679,
+          "min_heavy_dist_A": 2.805318989468611,
+          "heavy_clashes": 0,
+          "hbond_contacts": 8
+        },
+        {
+          "conf_id": 3,
+          "affinity_kcal": -8.658,
+          "min_heavy_dist_A": 2.9544290427498465,
+          "heavy_clashes": 0,
+          "hbond_contacts": 6
+        },
+        {
+          "conf_id": 1,
+          "affinity_kcal": -8.594,
+          "min_heavy_dist_A": 2.792047202721106,
+          "heavy_clashes": 0,
+          "hbond_contacts": 7
+        },
+        {
+          "conf_id": 5,
+          "affinity_kcal": -8.526,
+          "min_heavy_dist_A": 2.9204951408581796,
+          "heavy_clashes": 0,
+          "hbond_contacts": 6
+        },
+        {
+          "conf_id": 6,
+          "affinity_kcal": -8.512,
+          "min_heavy_dist_A": 2.8170105834987846,
+          "heavy_clashes": 0,
+          "hbond_contacts": 6
+        },
+        {
+          "conf_id": 7,
+          "affinity_kcal": -8.37,
+          "min_heavy_dist_A": 2.8461525545512694,
+          "heavy_clashes": 0,
+          "hbond_contacts": 5
+        },
+        {
+          "conf_id": 0,
+          "affinity_kcal": -8.34,
+          "min_heavy_dist_A": 2.87203201937623,
+          "heavy_clashes": 0,
+          "hbond_contacts": 6
+        }
+      ],
+      "elapsed_s": 50.34501245800038
+    }
+  },
+  "phase5_openmm_refinement": {
+    "complex_energy_init_kcal": 29469.049066184616,
+    "complex_energy_final_kcal": 25874.397805332883,
+    "bound_strain_kcal": 7.507509204053278,
+    "ligand_shift_rmsd_A": 0.24055217369752438,
+    "charge_method": "openff-gnn-am1bcc-0.1.0-rc.3.pt",
+    "interactions": {
+      "min_heavy_dist_A": 2.351063143511955,
+      "heavy_clashes_lt_2p5A": 1,
+      "heavy_contacts_le_4p0A": 65,
+      "polar_hbond_contacts_le_3p5A": 9,
+      "centroid": [
+        -4.5313045387595245,
+        -20.52281196990853,
+        -40.97145844135344
+      ]
+    },
+    "elapsed_s": 5.0482463900002585
+  },
+  "total_elapsed_s": 75.50790420200019,
+  "outputs": {
+    "designed_sdf": "/home/antigravity/leelasd/oligo-macs/demo_5mer/output/designed_5mer_macrocycle.sdf",
+    "designed_pdb": "/home/antigravity/leelasd/oligo-macs/demo_5mer/output/designed_5mer_macrocycle.pdb",
+    "docked_sdf": "/home/antigravity/leelasd/oligo-macs/demo_5mer/output/docked_5mer_macrocycle_mpro.sdf",
+    "docked_pdb": "/home/antigravity/leelasd/oligo-macs/demo_5mer/output/docked_5mer_macrocycle_mpro.pdb",
+    "complex_pdb": "/home/antigravity/leelasd/oligo-macs/demo_5mer/output/docked_5mer_macrocycle_complex_mpro.pdb"
+  }
+}
